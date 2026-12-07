@@ -1,6 +1,8 @@
 // 기본 단어: 일상 기초 단어. 한 줄 = 그림|영어|일본어 표기|일본어 읽기(가나)|한국어
 // 일본어 표기가 보통 가나로만 쓰는 단어면 표기와 읽기가 같다. 로마자는 읽기에서 자동으로 만든다(romaji.js).
 // 단어를 고치거나 빼도 다른 단어의 기록은 그대로다. (단어의 id는 'b:' + 영어)
+import { DICT_RAW } from './dictWords.js'
+
 const RAW = `
 🍎|apple|りんご|りんご|사과
 🍌|banana|バナナ|バナナ|바나나
@@ -248,9 +250,22 @@ const RAW = `
 🖊️|pen|ペン|ペン|펜
 `
 
-export const BUILTIN = RAW.trim()
+const BASIC = RAW.trim()
   .split('\n')
   .map((line) => {
     const [emoji, en, ja, kana, ko] = line.split('|')
-    return { id: `b:${en}`, emoji, en, ja, kana, ko, mine: false }
+    return { id: `b:${en}`, emoji, en, ja, kana, ko, level: 1, mine: false }
   })
+
+// 한국어기초사전 초급·중급 단어 (dictWords.js). 위 기본 단어와 한국어가 같은 낱말은 뺀다.
+const basicKo = new Set(BASIC.map((w) => w.ko))
+const DICT = DICT_RAW.trim()
+  .split('\n')
+  .map((line) => {
+    const [level, emoji, en, ja, kana, ko] = line.split('|')
+    return { id: `k:${ko}|${en}`, emoji, en, ja, kana, ko, level: Number(level), mine: false }
+  })
+  .filter((w) => !basicKo.has(w.ko))
+
+export const BUILTIN = [...BASIC, ...DICT]
+export const LEVEL_NAMES = { 1: '초급', 2: '중급' }

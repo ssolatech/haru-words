@@ -1,5 +1,5 @@
 // 폰(브라우저 localStorage)에 저장하는 것: 내가 추가한 단어, 단어별로 본 횟수, 오늘의 단어, 설정.
-// 기본 단어는 코드(words.js)에 들어 있고 저장하지 않는다. 어디로도 보내지 않는다.
+// 기본 단어(words.js, dictWords.js)는 코드에 들어 있고 저장하지 않는다. 어디로도 보내지 않는다.
 import { BUILTIN } from './words.js'
 import { isKana } from './romaji.js'
 
@@ -8,7 +8,11 @@ export const MAX_DAILY = 20
 export const LIMITS = { ko: 40, en: 60, ja: 40, kana: 40, emoji: 16 }
 const MAX_MINE = 2000
 
-export const DEFAULT_SETTINGS = { popup: true, dailyCount: 5, quiz: true }
+// flip: 뒤집기 퀴즈(한국어만 먼저). 기본은 꺼짐 = 처음부터 세 언어를 모두 보여 준다.
+// levels: 오늘의 단어로 고를 등급(1 초급, 2 중급). 내 단어는 늘 포함.
+export const DEFAULT_SETTINGS = { popup: true, dailyCount: 5, flip: false, levels: [1, 2] }
+// 단어 목록이 크게 바뀌면 올린다. 저장된 오늘의 단어가 이 값과 다르면 새로 고른다.
+const DAILY_VER = 2
 
 export const emptyState = () => ({ mine: [], stats: {}, daily: null, settings: { ...DEFAULT_SETTINGS } })
 
@@ -34,15 +38,21 @@ export function sanitize(raw) {
   }
   const d = raw.daily
   if (d && typeof d.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d.date) && Array.isArray(d.ids)) {
-    s.daily = { date: d.date, ids: d.ids.filter((x) => typeof x === 'string').slice(0, MAX_DAILY) }
+    if (d.v === DAILY_VER) s.daily = { date: d.date, v: DAILY_VER, ids: d.ids.filter((x) => typeof x === 'string').slice(0, MAX_DAILY) }
   }
   const st = raw.settings && typeof raw.settings === 'object' ? raw.settings : {}
   s.settings = {
     popup: st.popup !== false,
-    quiz: st.quiz !== false,
+    flip: st.flip === true,
+    levels: cleanLevels(st.levels),
     dailyCount: Number.isInteger(st.dailyCount) && st.dailyCount >= 1 && st.dailyCount <= MAX_DAILY ? st.dailyCount : DEFAULT_SETTINGS.dailyCount,
   }
   return s
+}
+
+function cleanLevels(v) {
+  const levels = Array.isArray(v) ? [1, 2].filter((l) => v.includes(l)) : []
+  return levels.length ? levels : [...DEFAULT_SETTINGS.levels]
 }
 
 /** 단어 입력값 검사. 한국어는 꼭 있어야 하고, 영어나 일본어 중 하나는 있어야 한다. 잘못되면 null */
@@ -85,21 +95,22 @@ export function todayKey(now = Date.now()) {
 
 /**
  * 오늘의 단어 { date, ids }. 오늘 이미 골랐으면 그대로 쓴다(지운 단어는 빼고, 개수 설정이 바뀌었으면 맞춘다).
- * 새로 고를 때는 덜 본 단어부터 고르고, 본 횟수가 같으면 무작위로 고른다. 그래서 모든 단어가 골고루 나온다.
+ * 새로 고를 때는 덜 본 단어부터 고르고(같으면 내 단어 먼저), 그다음은 무작위로 고른다. 그래서 모든 단어가 골고루 나온다.
  */
 export function dailyWords(state, now = Date.now()) {
   const date = todayKey(now)
-  const words = allWords(state)
+  const levels = state.settings.levels
+  const words = allWords(state).filter((w) => w.mine || levels.includes(w.level))
   const valid = new Set(words.map((w) => w.id))
   const count = state.settings.dailyCount
   const ids = state.daily?.date === date ? state.daily.ids.filter((id) => valid.has(id)).slice(0, count) : []
   if (ids.length < count) {
     const taken = new Set(ids)
-    const rest = words.filter((w) => !taken.has(w.id)).map((w) => ({ id: w.id, n: state.stats[w.id]?.n ?? 0, r: Math.random() }))
-    rest.sort((a, b) => a.n - b.n || a.r - b.r)
+    const rest = words.filter((w) => !taken.has(w.id)).map((w) => ({ id: w.id, n: state.stats[w.id]?.n ?? 0, mine: w.mine ? 1 : 0, r: Math.random() }))
+    rest.sort((a, b) => a.n - b.n || b.mine - a.mine || a.r - b.r)
     ids.push(...rest.slice(0, count - ids.length).map((w) => w.id))
   }
-  return { date, ids }
+  return { date, v: DAILY_VER, ids }
 }
 
-export const sameDaily = (a, b) => Boolean(a && b && a.date === b.date && a.ids.join() === b.ids.join())
+export const sameDaily = (a, b) => Boolean(a && b && a.date === b.date && a.v === b.v && a.ids.join() === b.ids.join())

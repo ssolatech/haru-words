@@ -2,8 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import WordCard from './WordCard.jsx'
 
 // 확! 튀어나오는 전체 화면 단어 카드. words를 차례대로 보여 준다.
-// 카드를 누르면 뒤집기(퀴즈), 옆으로 밀거나 '다음 단어'를 누르면 다음 카드.
-export default function Popup({ words, title, quiz, onShown, onClose }) {
+// 뒤집기 퀴즈가 켜져 있으면 카드를 눌러 뒤집는다. 옆으로 밀거나 '다음 단어'를 누르면 다음 카드.
+export default function Popup({ words, title, flip, onShown, onClose }) {
   const [idx, setIdx] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [leaving, setLeaving] = useState(null) // 'left' | 'down'
@@ -67,7 +67,7 @@ export default function Popup({ words, title, quiz, onShown, onClose }) {
     drag.current = null
     if (cardRef.current) cardRef.current.style.transform = ''
     if (moved && Math.abs(e.clientX - x) > 70) next()
-    else if (!moved && quiz) setFlipped((f) => !f)
+    else if (!moved && flip) setFlipped((f) => !f)
   }
 
   return (
@@ -94,7 +94,7 @@ export default function Popup({ words, title, quiz, onShown, onClose }) {
             if (cardRef.current) cardRef.current.style.transform = ''
           }}
         >
-          <WordCard word={word} quiz={quiz} flipped={flipped} onFlip={() => {}} />
+          <WordCard word={word} flip={flip} flipped={flipped} />
         </div>
       ) : (
         <div key="end" className="pop-card pop-end">

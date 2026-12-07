@@ -27,5 +27,7 @@ export default defineConfig({
   // 설정 화면 맨 아래에 보이는 버전(한국 시각으로 빌드한 때). 새 버전이 적용됐는지 확인하는 용도.
   define: { __APP_VERSION__: JSON.stringify(new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 16).replace('T', ' ')) },
   base: './',
+  // 단어 데이터(약 5,800개)가 앱 안에 들어 있어서 파일이 크다. 압축하면 200KB 정도라 괜찮다.
+  build: { chunkSizeWarningLimit: 800 },
   server: { port: 5174 },
 })

@@ -1,6 +1,7 @@
 import { useState } from 'react'
+import { LEVEL_NAMES } from '../words.js'
 
-// 단어장: 검색 + 전체/내 단어. 단어를 누르면 카드로 크게 본다.
+// 단어장: 검색 + 전체/초급/중급/내 단어. 단어를 누르면 카드로 크게 본다.
 export default function WordList({ words, onOpen, onEdit }) {
   const [q, setQ] = useState('')
   const [filter, setFilter] = useState('all')
@@ -9,7 +10,7 @@ export default function WordList({ words, onOpen, onEdit }) {
   const query = q.trim().toLowerCase()
   const shown = words.filter(
     (w) =>
-      (filter === 'all' || w.mine) &&
+      (filter === 'all' || (filter === 'mine' ? w.mine : !w.mine && w.level === filter)) &&
       (!query || [w.ko, w.en, w.ja, w.kana].some((t) => t && t.toLowerCase().includes(query))),
   )
   const mineCount = words.filter((w) => w.mine).length
@@ -32,6 +33,11 @@ export default function WordList({ words, onOpen, onEdit }) {
         <button type="button" className={`chip ${filter === 'all' ? 'active' : ''}`} onClick={() => setFilter('all')}>
           전체
         </button>
+        {[1, 2].map((lv) => (
+          <button key={lv} type="button" className={`chip ${filter === lv ? 'active' : ''}`} onClick={() => { setFilter(lv); setLimit(40) }}>
+            {LEVEL_NAMES[lv]}
+          </button>
+        ))}
         <button type="button" className={`chip ${filter === 'mine' ? 'active' : ''}`} onClick={() => setFilter('mine')}>
           ✏️ 내 단어 {mineCount}
         </button>
@@ -44,9 +50,12 @@ export default function WordList({ words, onOpen, onEdit }) {
           {shown.slice(0, limit).map((w) => (
             <li key={w.id} className="word-row">
               <button type="button" className="word-main" onClick={() => onOpen(w)}>
-                <span className="row-emoji" aria-hidden>{w.emoji}</span>
+                <span className="row-emoji" aria-hidden>{w.emoji || '·'}</span>
                 <span className="row-text">
-                  <strong>{w.ko}</strong>
+                  <strong>
+                    {w.ko}
+                    {!w.mine && LEVEL_NAMES[w.level] && <span className={`row-level lv${w.level}`}>{LEVEL_NAMES[w.level]}</span>}
+                  </strong>
                   <span className="row-sub">
                     {w.en}
                     {w.en && w.ja && ' · '}

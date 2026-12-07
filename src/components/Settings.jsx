@@ -2,6 +2,9 @@ import { useEffect, useState } from 'react'
 import Sheet from './Sheet.jsx'
 import { confirmDialog } from './Dialog.jsx'
 import { MAX_DAILY } from '../store.js'
+import { BUILTIN, LEVEL_NAMES } from '../words.js'
+
+const levelCounts = BUILTIN.reduce((c, w) => ({ ...c, [w.level]: (c[w.level] || 0) + 1 }), {})
 import { canSpeak, hasVoice, speak, waitVoices } from '../speech.js'
 
 export default function Settings({ settings, mineCount, onChange, onResetStats, onDeleteMine, onClose }) {
@@ -58,14 +61,37 @@ export default function Settings({ settings, mineCount, onChange, onResetStats, 
               </button>
             </div>
           </div>
+          <div className="switch-row">
+            <span>
+              난이도
+              <span className="muted small block">고른 등급에서만 오늘의 단어를 골라요. 둘 다 고르면 섞어서 나와요.</span>
+            </span>
+            <div className="row-btns" role="group" aria-label="난이도">
+              {[1, 2].map((lv) => {
+                const on = settings.levels.includes(lv)
+                return (
+                  <button
+                    key={lv}
+                    type="button"
+                    className={`chip ${on ? 'active' : ''}`}
+                    aria-pressed={on}
+                    disabled={on && settings.levels.length === 1}
+                    onClick={() => onChange({ levels: on ? settings.levels.filter((l) => l !== lv) : [...settings.levels, lv].sort() })}
+                  >
+                    {LEVEL_NAMES[lv]} {levelCounts[lv]}
+                  </button>
+                )
+              })}
+            </div>
+          </div>
           <label className="switch-row">
             <span>
               뒤집기 퀴즈
               <span className="muted small block">
-                {settings.quiz ? '한국어만 먼저 보이고, 카드를 누르면 영어·일본어가 나와요.' : '처음부터 세 언어를 모두 보여 줘요.'}
+                {settings.flip ? '한국어만 먼저 보이고, 카드를 누르면 영어·일본어가 나와요.' : '꺼져 있으면 처음부터 세 언어를 모두 보여 줘요.'}
               </span>
             </span>
-            <input type="checkbox" className="switch" checked={settings.quiz} onChange={(e) => onChange({ quiz: e.target.checked })} />
+            <input type="checkbox" className="switch" checked={settings.flip} onChange={(e) => onChange({ flip: e.target.checked })} />
           </label>
         </section>
 
@@ -106,6 +132,14 @@ export default function Settings({ settings, mineCount, onChange, onResetStats, 
             )}
           </div>
           <p className="muted small">내 단어와 기록은 이 폰에만 저장되고, 어디로도 보내지 않아요.</p>
+        </section>
+
+        <section>
+          <h3>📖 단어 출처</h3>
+          <p className="small muted">
+            초급·중급 단어와 영어·일본어 번역은 국립국어원 「한국어기초사전」(krdict.korean.go.kr)에서 가져왔어요(CC BY-SA 2.0 KR).
+            일본어 표기는 JMdict(EDRDG, CC BY-SA 4.0)를 참고해 다듬었어요. 가공한 단어 데이터도 같은 조건(CC BY-SA)으로 공개해요.
+          </p>
         </section>
 
         <p className="version tiny muted">버전 {__APP_VERSION__}</p>

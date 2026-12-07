@@ -115,7 +115,7 @@ export default function App() {
           <div className="today">
             {today.map((w) => (
               <button key={w.id} type="button" className="today-chip" onClick={() => setPopup({ words: [w], title: '단어', key: Date.now() })}>
-                <span aria-hidden>{w.emoji}</span> {w.ko}
+                {w.emoji && <span aria-hidden>{w.emoji}</span>} {w.ko}
               </button>
             ))}
           </div>
@@ -133,7 +133,7 @@ export default function App() {
           key={popup.key}
           words={popup.words}
           title={popup.title}
-          quiz={state.settings.quiz}
+          flip={state.settings.flip}
           onShown={popup.title === '단어' ? undefined : markShown}
           onClose={() => setPopup(null)}
         />

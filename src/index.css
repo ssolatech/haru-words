@@ -233,6 +233,14 @@ h1, h2, h3, p { margin: 0; }
 }
 .speak-btn:active { transform: scale(0.92); }
 .mine-badge { align-self: center; font-size: 12px; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 3px 10px; }
+.level-badge { align-self: center; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 3px 10px; }
+.level-badge.lv1 { color: var(--ko); background: color-mix(in srgb, var(--ko) 14%, transparent); }
+.level-badge.lv2 { color: var(--en); background: color-mix(in srgb, var(--en) 14%, transparent); }
+.open-head { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; margin-bottom: 4px; }
+.open-head .w-ko.big { color: var(--ko); line-height: 1.25; overflow-wrap: anywhere; }
+.row-level { font-size: 11px; font-weight: 700; margin-left: 6px; }
+.row-level.lv1 { color: var(--ko); }
+.row-level.lv2 { color: var(--en); }
 
 .pop-end {
   flex-direction: column; justify-content: center; align-items: center; gap: 10px; text-align: center;
