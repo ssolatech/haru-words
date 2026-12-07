@@ -4,6 +4,7 @@ import WordList from './components/WordList.jsx'
 import WordForm from './components/WordForm.jsx'
 import Settings from './components/Settings.jsx'
 import { alertDialog } from './components/Dialog.jsx'
+import { BUILTIN_SORTED } from './words.js'
 import { allWords, dailyWords, loadState, sameDaily, saveState, todayKey } from './store.js'
 
 const AWAY_MS = 60_000 // 이만큼 넘게 다른 앱에 있다가 돌아오면 오늘의 단어를 다시 띄운다
@@ -84,7 +85,7 @@ export default function App() {
   }
 
   const today = state.daily?.date === todayKey() ? state.daily.ids.map((id) => byId.get(id)).filter(Boolean) : []
-  const listWords = [...state.mine, ...words.filter((w) => !w.mine)]
+  const listWords = [...state.mine, ...BUILTIN_SORTED]
 
   return (
     <div className="app">

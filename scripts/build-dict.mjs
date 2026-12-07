@@ -4,6 +4,7 @@
 // - JMdict: github.com/scriptin/jmdict-simplified 의 jmdict-eng-common
 import fs from 'fs'
 const [levelsPath, jmPath, outPath] = process.argv.slice(2)
+const fixesPath = new URL('./dict-fixes.tsv', import.meta.url)
 const rows = JSON.parse(fs.readFileSync(levelsPath, 'utf8'))
 const jm = JSON.parse(fs.readFileSync(jmPath, 'utf8')).words
 
@@ -120,6 +121,38 @@ for (const o of rows) {
   const enClean = en.replace(/^being /, '')
   out.push([level, emoji, enClean, j.ja, j.kana, ko].join('|'))
 }
+// 사람이 검토해서 고친 내용(scripts/dict-fixes.tsv): 한국어<TAB>원래 영어<TAB>DROP 또는 그림|영어|일본어|읽기
+const fixes = new Map()
+if (fs.existsSync(fixesPath)) {
+  for (const line of fs.readFileSync(fixesPath, 'utf8').split(/\r?\n/)) {
+    if (!line.trim() || line.startsWith('#')) continue
+    const [ko, en, fix] = line.split('\t')
+    if (ko && en && fix) fixes.set(ko + '|' + en, fix.trim())
+  }
+}
+let fixed = 0, dropped = 0
+const used = new Set()
+for (let i = out.length - 1; i >= 0; i--) {
+  const [level, , en, , , ko] = out[i].split('|')
+  const fix = fixes.get(ko + '|' + en)
+  if (!fix) continue
+  used.add(ko + '|' + en)
+  if (fix === 'DROP') { out.splice(i, 1); dropped++; continue }
+  const [emoji, nen, nja, nkana] = fix.split('|')
+  if (!nen || !nja || !isKana(nkana)) throw new Error('bad fix: ' + ko + ' ' + fix)
+  out[i] = [level, emoji, nen, nja, nkana, ko].join('|')
+  fixed++
+}
+// 고친 뒤 같은 낱말(한국어+영어)이 겹치면 하나만 남긴다 (예: -적 낱말의 명사·관형사)
+{
+  const keep = new Set()
+  for (let i = 0; i < out.length; i++) {
+    const [, , en, , , ko] = out[i].split('|')
+    if (keep.has(ko + '|' + en)) { out.splice(i, 1); i--; dropped++ } else keep.add(ko + '|' + en)
+  }
+}
+const unused = [...fixes.keys()].filter((k) => !used.has(k))
+console.log('fixes applied', fixed, 'dropped', dropped, 'unmatched', unused.length, unused.slice(0, 10))
 if (out.some((l) => l.includes('`') || l.includes('${') || l.includes(String.fromCharCode(92)))) throw new Error('bad char')
 console.log('words', out.length, 'L1', out.filter((l) => l[0] === '1').length, 'L2', out.filter((l) => l[0] === '2').length, 'skipped', skipped)
 const header = `// 자동 생성 파일 (scripts/build-dict.mjs) — 손으로 고치지 마세요.

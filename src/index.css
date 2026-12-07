@@ -185,7 +185,7 @@ h1, h2, h3, p { margin: 0; }
 .icon-btn.light:hover { background: rgb(255 255 255 / 0.1); }
 
 .pop-card {
-  flex: 1; width: 100%; max-width: 480px; max-height: 580px; margin: 16px 0;
+  flex: 1; min-height: 0; width: 100%; max-width: 480px; max-height: 580px; margin: 16px 0;
   display: flex; position: relative; touch-action: pan-y; user-select: none;
   animation: burst 0.55s cubic-bezier(0.2, 1.6, 0.4, 1);
 }
@@ -214,6 +214,14 @@ h1, h2, h3, p { margin: 0; }
 
 .face { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 26px 22px; }
 .wcard:not(.flip) .face { height: 100%; }
+/* 펼친 카드: 공간이 남으면 가운데, 모자라면 카드 안에서 스크롤 (버튼은 늘 화면 안에) */
+.wcard:not(.flip) { min-height: 0; display: flex; }
+.face.open { flex: 1; min-height: 0; justify-content: flex-start; overflow-y: auto; gap: 12px; }
+.face.open > :first-child { margin-top: auto; }
+.face.open > :last-child { margin-bottom: auto; }
+.w-en.mid { font-size: 21px; } .w-en.long { font-size: 18px; }
+.w-ja.mid { font-size: 23px; } .w-ja.long { font-size: 19px; }
+.w-ko.big.mid { font-size: 29px; } .w-ko.big.long { font-size: 25px; }
 .front { align-items: center; text-align: center; }
 .w-emoji { font-size: 76px; line-height: 1.1; }
 .small-emoji { font-size: 44px; text-align: center; }
@@ -276,4 +284,17 @@ h1, h2, h3, p { margin: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+.face.back { justify-content: flex-start; overflow-y: auto; }
+.face.back > :first-child { margin-top: auto; }
+.face.back > :last-child { margin-bottom: auto; }
+/* 키가 작은 폰: 카드 안 여백을 줄여서 한 화면에 들어오게 */
+@media (max-height: 640px) {
+  .face { padding: 18px 16px; gap: 10px; }
+  .face.open { gap: 9px; }
+  .small-emoji { font-size: 34px; }
+  .w-ko.big { font-size: 28px; }
+  .lang { padding: 9px 12px; }
+  .w-en { font-size: 22px; } .w-ja { font-size: 24px; }
+  .pop-card { margin: 10px 0; }
 }

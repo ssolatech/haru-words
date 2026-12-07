@@ -265,7 +265,9 @@ const DICT = DICT_RAW.trim()
     const [level, emoji, en, ja, kana, ko] = line.split('|')
     return { id: `k:${ko}|${en}`, emoji, en, ja, kana, ko, level: Number(level), mine: false }
   })
-  .filter((w) => !basicKo.has(w.ko))
+  .filter((w, i, all) => !basicKo.has(w.ko) && all.findIndex((x) => x.id === w.id) === i)
 
 export const BUILTIN = [...BASIC, ...DICT]
+// 단어장에 보여 줄 순서: 가나다순
+export const BUILTIN_SORTED = [...BUILTIN].sort((a, b) => a.ko.localeCompare(b.ko, 'ko'))
 export const LEVEL_NAMES = { 1: '초급', 2: '중급' }

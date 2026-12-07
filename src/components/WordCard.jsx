@@ -19,6 +19,9 @@ function SpeakBtn({ text, lang, label }) {
   )
 }
 
+// 긴 단어는 글자를 줄여서 한 화면에 들어오게 한다
+const fit = (text, mid, long) => (text.length > long ? ' long' : text.length > mid ? ' mid' : '')
+
 function Badges({ word }) {
   if (word.mine) return <span className="mine-badge">내 단어</span>
   if (LEVEL_NAMES[word.level]) return <span className={`level-badge lv${word.level}`}>{LEVEL_NAMES[word.level]}</span>
@@ -37,7 +40,7 @@ export default function WordCard({ word, flip, flipped }) {
         <div className="lang">
           <span className="flag" aria-label="영어">🇺🇸</span>
           <div className="lang-body">
-            <p className="w-en" lang="en">{word.en}</p>
+            <p className={'w-en' + fit(word.en, 14, 24)} lang="en">{word.en}</p>
           </div>
           <SpeakBtn text={word.en} lang="en-US" label="영어" />
         </div>
@@ -46,7 +49,7 @@ export default function WordCard({ word, flip, flipped }) {
         <div className="lang">
           <span className="flag" aria-label="일본어">🇯🇵</span>
           <div className="lang-body">
-            <p className="w-ja" lang="ja">{word.ja}</p>
+            <p className={'w-ja' + fit(word.ja, 5, 8)} lang="ja">{word.ja}</p>
             {(kanaDiffers || romaji) && (
               <p className="w-read">
                 {kanaDiffers && <span lang="ja">{word.kana}</span>}
@@ -67,7 +70,7 @@ export default function WordCard({ word, flip, flipped }) {
         <div className="face open">
           <div className="open-head">
             {word.emoji && <div className="w-emoji small-emoji">{word.emoji}</div>}
-            <p className="w-ko big">{word.ko}</p>
+            <p className={'w-ko big' + fit(word.ko, 5, 7)}>{word.ko}</p>
             <Badges word={word} />
           </div>
           {langs}
@@ -81,7 +84,7 @@ export default function WordCard({ word, flip, flipped }) {
       <div className="flip-inner">
         <div className="face front" aria-hidden={flipped}>
           {word.emoji && <div className="w-emoji">{word.emoji}</div>}
-          <p className="w-ko big">{word.ko}</p>
+          <p className={'w-ko big' + fit(word.ko, 5, 7)}>{word.ko}</p>
           <Badges word={word} />
           <p className="tap-hint">영어·일본어로 뭘까요? 눌러서 확인 👆</p>
         </div>
