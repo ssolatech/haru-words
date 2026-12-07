@@ -70,10 +70,13 @@ export default function WordCard({ word, flip, flipped }) {
         <div className="face open">
           <div className="open-head">
             {word.emoji && <div className="w-emoji small-emoji">{word.emoji}</div>}
-            <p className={'w-ko big' + fit(word.ko, 5, 7)}>{word.ko}</p>
             <Badges word={word} />
           </div>
           {langs}
+          <div className="ko-meaning">
+            <span className="ko-label">뜻</span>
+            <p className="w-ko">{word.ko}</p>
+          </div>
         </div>
       </div>
     )
