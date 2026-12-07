@@ -298,20 +298,3 @@ h1, h2, h3, p { margin: 0; }
   .w-en { font-size: 22px; } .w-ja { font-size: 24px; }
   .pop-card { margin: 10px 0; }
 }
-/* 펼친 카드: 영어·일본어를 크게, 한국어 뜻은 맨 아래에 */
-.face.open .lang { padding: 16px 16px; }
-.face.open .w-en { font-size: 31px; line-height: 1.2; }
-.face.open .w-ja { font-size: 33px; line-height: 1.25; }
-.face.open .w-en.mid { font-size: 25px; } .face.open .w-en.long { font-size: 20px; }
-.face.open .w-ja.mid { font-size: 27px; } .face.open .w-ja.long { font-size: 22px; }
-.face.open .w-read { font-size: 15px; }
-.ko-meaning { display: flex; align-items: baseline; justify-content: center; gap: 8px; padding: 6px 4px 0; border-top: 1px dashed var(--line); }
-.ko-label { font-size: 12px; font-weight: 700; color: var(--muted); }
-.ko-meaning .w-ko { font-size: 19px; font-weight: 700; color: var(--ko); overflow-wrap: anywhere; }
-@media (max-height: 640px) {
-  .face.open .lang { padding: 11px 12px; }
-  .face.open .w-en { font-size: 26px; }
-  .face.open .w-ja { font-size: 28px; }
-  .face.open .w-en.mid { font-size: 22px; } .face.open .w-en.long { font-size: 18px; }
-  .face.open .w-ja.mid { font-size: 24px; } .face.open .w-ja.long { font-size: 20px; }
-}
