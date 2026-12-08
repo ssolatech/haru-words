@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { toRomaji } from '../romaji.js'
 import { canSpeak, speak } from '../speech.js'
-import { choicesFor, eligibleWords, loadSentences, pickWords, seenIds, sentenceChoices, shuffle } from '../game.js'
+import { choicesFor, eligibleWords, loadSentences, pickWords, seenIds, sentenceChoices, shuffle, uniquePairs } from '../game.js'
+import { lockScroll } from '../lock.js'
 
 const QUIZ_N = 10
 const MATCH_BOARDS = 3
@@ -24,13 +25,14 @@ export default function Games({ state, onOpenWord, onClose }) {
   const [sentences, setSentences] = useState(null) // Map | 'error' | null(불러오는 중)
 
   useEffect(() => {
-    document.documentElement.classList.add('locked')
-    const onKey = (e) => e.key === 'Escape' && onClose()
+    const unlock = lockScroll()
+    // 위에 단어 카드나 안내창이 떠 있으면 Esc는 그쪽만 닫는다
+    const onKey = (e) => e.key === 'Escape' && !document.querySelector('.popup, .dialog-dim') && onClose()
     window.addEventListener('keydown', onKey)
     loadSentences().then(setSentences, () => setSentences('error'))
     return () => {
       window.removeEventListener('keydown', onKey)
-      document.documentElement.classList.remove('locked')
+      unlock()
     }
   }, [onClose])
 
@@ -170,18 +172,6 @@ export default function Games({ state, onOpenWord, onClose }) {
 // 긴 낱말은 글자를 줄여서 낱말 중간에서 줄이 바뀌지 않게
 const longText = (t) => (Math.max(...String(t).split(/[ ,]+/).map((x) => x.length)) > 11 ? ' long' : '')
 
-// 한 판에 같은 한국어·같은 답이 두 번 나오지 않게
-function uniquePairs(words, lang) {
-  const ko = new Set()
-  const ans = new Set()
-  return words.filter((w) => {
-    if (ko.has(w.ko) || ans.has(w[lang])) return false
-    ko.add(w.ko)
-    ans.add(w[lang])
-    return true
-  })
-}
-
 function Progress({ idx, total, score }) {
   return (
     <div className="game-progress">
@@ -300,6 +290,9 @@ function Match({ words, lang, onDone }) {
   const [bad, setBad] = useState(null) // [leftId, rightId] 잠깐 빨갛게
   const missed = useRef(new Set())
   const wrongWords = useRef([])
+  const timers = useRef([])
+  useEffect(() => () => timers.current.forEach(clearTimeout), [])
+  const later = (fn, ms) => timers.current.push(setTimeout(fn, ms))
 
   const tap = (side, w) => {
     if (done.has(w.id) || bad) return
@@ -314,7 +307,7 @@ function Match({ words, lang, onDone }) {
       const nd = new Set(done).add(w.id)
       setDone(nd)
       if (nd.size === cur.length) {
-        setTimeout(() => {
+        later(() => {
           if (board + 1 >= boards) {
             const total = boards * MATCH_N
             onDone({ correct: total - wrongWords.current.length, total, wrong: wrongWords.current })
@@ -337,7 +330,7 @@ function Match({ words, lang, onDone }) {
         }
       }
       setBad(side === 'l' ? [w.id, a] : [a, w.id])
-      setTimeout(() => setBad(null), 500)
+      later(() => setBad(null), 500)
     }
   }
 

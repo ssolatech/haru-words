@@ -35,7 +35,7 @@ export function pickWords(state, n, scope, ok = () => true) {
 
 // 영어 뜻을 낱말 단위로 ("shop, store" → shop, store). 겹치면 보기로 쓰지 않는다.
 const enForms = (en) => new Set(en.toLowerCase().split(/,\s*/).map((f) => f.replace(/\([^)]*\)/g, '').trim()).filter(Boolean))
-const overlaps = (a, b) => {
+export const overlaps = (a, b) => {
   const fa = enForms(a)
   for (const f of enForms(b)) if (fa.has(f)) return true
   return false
@@ -99,15 +99,37 @@ export function sentenceChoices(sent, word, sentences, byId) {
   const all = [...sentences.values()]
   const picked = [sent.plain]
   const used = new Set([sent.plain.toLowerCase()])
-  for (let tries = 0; tries < 600 && picked.length < 4; tries++) {
-    const s = all[Math.floor(Math.random() * all.length)]
-    const w = byId.get(s.id)
-    if (!w || s.pos !== sent.pos || used.has(s.plain.toLowerCase()) || w.ko === word.ko) continue
-    if (overlaps(word.en, w.en) || overlaps(word.en, s.plain) || overlaps(w.en, sent.plain)) continue
-    // 여러 낱말 정답이면 보기도 여러 낱말로, 한 낱말이면 한 낱말로
-    if (s.plain.includes(' ') !== sent.plain.includes(' ')) continue
-    picked.push(s.plain)
-    used.add(s.plain.toLowerCase())
+  // 빈칸 앞이 a/an이면 보기도 거기에 맞는 소리로 시작하는 낱말만 (an ___ → 모음으로 시작하는 답이 티 나지 않게)
+  const article = /\b(a|an)\s+$/i.exec(sent.before)?.[1].toLowerCase()
+  const vowel = (t) => /^[aeiou]/i.test(t)
+  const order = shuffle(all)
+  // 1단계: 같은 품사 + 낱말 수(한 낱말/여러 낱말)도 같게. 모자라면 낱말 수, 그다음 품사 조건을 푼다.
+  for (const strict of [2, 1, 0]) {
+    for (const s of order) {
+      if (picked.length >= 4) break
+      const w = byId.get(s.id)
+      if (!w || used.has(s.plain.toLowerCase()) || w.ko === word.ko) continue
+      if (strict >= 1 && s.pos !== sent.pos) continue
+      if (strict >= 2 && s.plain.includes(' ') !== sent.plain.includes(' ')) continue
+      if (overlaps(word.en, w.en) || overlaps(word.en, s.plain) || overlaps(w.en, sent.plain)) continue
+      if (article && vowel(s.plain) !== vowel(sent.plain)) continue
+      picked.push(s.plain)
+      used.add(s.plain.toLowerCase())
+    }
   }
   return shuffle(picked)
+}
+
+// ---- 짝 맞추기 ----
+
+// 한 판에 같은 한국어, 같은 답, 뜻이 겹치는 답(shop, store / store)이 같이 나오지 않게. 겹치면 어느 쪽과 이어도 맞는 것처럼 보여서 헷갈린다.
+export function uniquePairs(words, lang) {
+  const taken = []
+  return words.filter((w) => {
+    const clash = taken.some((t) =>
+      t.ko === w.ko || t[lang] === w[lang] || (lang === 'en' ? overlaps(t.en, w.en) : t.kana && t.kana === w.kana),
+    )
+    if (!clash) taken.push(w)
+    return !clash
+  })
 }

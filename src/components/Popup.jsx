@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import WordCard from './WordCard.jsx'
+import { lockScroll } from '../lock.js'
 
 // 확! 튀어나오는 전체 화면 단어 카드. words를 차례대로 보여 준다.
 // 뒤집기 퀴즈가 켜져 있으면 카드를 눌러 뒤집는다. 옆으로 밀거나 '다음 단어'를 누르면 다음 카드.
@@ -18,7 +19,7 @@ export default function Popup({ words, title, flip, onShown, onClose }) {
   }, [idx])
 
   useEffect(() => {
-    document.documentElement.classList.add('locked')
+    const unlock = lockScroll()
     const onKey = (e) => {
       if (e.key === 'Escape') close()
       else if (e.key === 'ArrowRight') next()
@@ -30,7 +31,7 @@ export default function Popup({ words, title, flip, onShown, onClose }) {
     window.addEventListener('keydown', onKey)
     return () => {
       window.removeEventListener('keydown', onKey)
-      document.documentElement.classList.remove('locked')
+      unlock()
     }
   })
 
