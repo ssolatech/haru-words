@@ -1,8 +1,9 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import Popup from './components/Popup.jsx'
 import WordList from './components/WordList.jsx'
 import WordForm from './components/WordForm.jsx'
 import Settings from './components/Settings.jsx'
+import Games from './components/Games.jsx'
 import { alertDialog } from './components/Dialog.jsx'
 import { BUILTIN_SORTED } from './words.js'
 import { allWords, dailyWords, loadState, sameDaily, saveState, todayKey } from './store.js'
@@ -14,6 +15,7 @@ export default function App() {
   const [popup, setPopup] = useState(null) // { words, title, key }
   const [editing, setEditing] = useState(null) // null | 'new' | word
   const [settingsOpen, setSettingsOpen] = useState(false)
+  const [gameOpen, setGameOpen] = useState(false)
   const [saveError, setSaveError] = useState('')
 
   useEffect(() => {
@@ -84,6 +86,9 @@ export default function App() {
     setEditing(null)
   }
 
+  const openWord = (w) => setPopup({ words: [w], title: '단어', key: Date.now() })
+  const closeGame = useCallback(() => setGameOpen(false), [])
+
   const today = state.daily?.date === todayKey() ? state.daily.ids.map((id) => byId.get(id)).filter(Boolean) : []
   const listWords = [...state.mine, ...BUILTIN_SORTED]
 
@@ -110,6 +115,16 @@ export default function App() {
         </span>
       </button>
 
+      <button type="button" className="hero game-hero" onClick={() => setGameOpen(true)}>
+        <span className="hero-icon" aria-hidden>
+          🎮
+        </span>
+        <span>
+          <strong>단어 게임</strong>
+          <span className="small block">뜻 맞추기 · 짝 맞추기 · 영어 빈칸 채우기</span>
+        </span>
+      </button>
+
       {today.length > 0 && (
         <section>
           <h2 className="section-title">📅 오늘의 단어</h2>
@@ -128,6 +143,8 @@ export default function App() {
       <button type="button" className="fab" aria-label="내 단어 추가" onClick={() => setEditing('new')}>
         +
       </button>
+
+      {gameOpen && <Games state={state} onOpenWord={openWord} onClose={closeGame} />}
 
       {popup && (
         <Popup

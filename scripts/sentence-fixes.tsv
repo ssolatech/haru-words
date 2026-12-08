@@ -1,0 +1,2073 @@
+# 빈칸 채우기 예문 검토 결과 (단어 id<TAB>DROP | 단어 id<TAB>BAN<TAB>Tatoeba 번호)
+b:hotel	BAN	11116479
+b:daytime	BAN	13219534
+b:word	BAN	42537
+b:ear	BAN	10110042
+b:fun	BAN	293019
+b:relief	BAN	56564
+b:no	BAN	30338
+b:above	BAN	488857
+b:to work	BAN	41687
+b:old (thing)	BAN	6223268
+b:pretty, clean	BAN	7965139
+b:light (weight)	BAN	6846868
+k:가꾸다|cultivate, grow	BAN	3598935
+k:가난|poverty	BAN	9440482
+k:가능|possibility, potentiality	BAN	12558584
+k:가라앉다|sink, settle	BAN	673216
+k:가로막다|block, be in the way	BAN	11887233
+k:가루|powder	BAN	3774794
+k:가르다|cut, divide	BAN	13183361
+k:가리키다|point, gesture	BAN	324902
+k:가슴|chest	BAN	11472190
+k:가정|home, family	BAN	256648
+k:가져가다|bring	BAN	3919234
+k:가져오다|bring	BAN	10685415
+k:가치|value	BAN	809657
+k:가톨릭|Catholic	DROP
+k:각각|each, every single	BAN	8361742
+k:각각|each, every	BAN	8363046
+k:각자|each, individual	BAN	9401987
+k:간|liver	BAN	6583701
+k:간격|interval, space	BAN	11574493
+k:간단하다|simple	BAN	3824433
+k:간단히|briefly	BAN	11195654
+k:간절하다|sincere, ardent	DROP
+k:간접적|indirect	BAN	14073256
+k:간판|sign, signboard	BAN	488200
+k:간호|nursing, attendance	BAN	8052502
+k:갈다|change, replace	BAN	325738
+k:갈비|galbi, ribs	BAN	8533268
+k:갈아타다|transfer, transship	BAN	276698
+k:감다|wash, bathe	BAN	10509186
+k:감다|wind, coil	BAN	13690343
+k:감동적|moving, touching	BAN	3148264
+k:감상문|review	BAN	262772
+k:감싸다|cover, wrap	BAN	3109286
+k:갑작스럽다|sudden, unexpected	BAN	316041
+k:값|price	BAN	2996727
+k:갖가지|assortment, variety	BAN	12971705
+k:개방|opening	BAN	13378881
+k:개성|characteristic	DROP
+k:개인적|individual	BAN	4930665
+k:개최|hosting, holding	BAN	11900940
+k:거두다|harvest, gather	BAN	10120896
+k:거북이|tortoise, turtle	BAN	10607634
+k:거스름돈|change	BAN	8255972
+k:거실|living room	BAN	10217260
+k:거치다|go via, pass through	BAN	8190335
+k:거품|bubble, foam	BAN	8012694
+k:건너다|cross, go across	BAN	12727132
+k:건네다|pass over, hand over	BAN	47706
+k:건드리다|touch	BAN	65899
+k:건지다|fish, scoop	DROP
+k:걸리다|hang	BAN	2952044
+k:걸치다|hang	BAN	13886790
+k:검토|examination, investigation	BAN	251529
+k:겁|fear	BAN	1582020
+k:겉|outside, surface	BAN	1186462
+k:게시|posting	BAN	244605
+k:견디다|bear, stand	BAN	17242
+k:결국|conclusion, end	BAN	37563
+k:결승|finals, final game	BAN	2252938
+k:결합|combination, union	BAN	238720
+k:경비|expense, expenditure	BAN	285179
+k:경쟁력|competitiveness	BAN	5726393
+k:경제|economy	BAN	2731927
+k:경제력|economic power	BAN	10105194
+k:경제적|economic	BAN	8190202
+k:경치|scenery, scene	BAN	620598
+k:곁|side, nearby	BAN	2640875
+k:계기|opportunity, chance	DROP
+k:계란|egg	BAN	10606011
+k:계속|continuance, succession	BAN	12891465
+k:계층|class	BAN	8436243
+k:계획|plan, program	BAN	8405289
+k:고개|head	BAN	8555710
+k:고국|homeland, native country	BAN	290773
+k:고급|high class, high grade	BAN	8563292
+k:고급스럽다|luxurious, exclusive	BAN	11188728
+k:고등|high-level	BAN	9669061
+k:고등어|mackerel	BAN	14104400
+k:고무|rubber	BAN	991158
+k:고생|trouble, hardship	BAN	54310
+k:고요|silence, quiet	BAN	7518989
+k:고장|breakdown, malfunction	BAN	7136663
+k:고전|classic	BAN	12079091
+k:고정|fixing, fixed	BAN	265513
+k:고층|upper floors	BAN	11533226
+k:곡식|grain, crop	BAN	2858956
+k:곧장|straight, directly	BAN	10861446
+k:골|goal	BAN	8511292
+k:골고루|equally, evenly	BAN	11489701
+k:곰|bear	BAN	12206343
+k:곱하다|multiply	BAN	12665628
+k:공격|attack, raid	BAN	10685339
+k:공연|performance, show	BAN	8416717
+k:공지|notice	BAN	7542538
+k:공포|fear	BAN	13486928
+k:과|department, section	BAN	3649468
+k:과외|private tutoring	BAN	10223979
+k:과장|head, chief	DROP
+k:관광|tourism	BAN	10114574
+k:관광지|tourist attraction	BAN	9257903
+k:관람|viewing	BAN	8566047
+k:관련|related	BAN	9081733
+k:관점|perspective, viewpoint	BAN	674935
+k:괴로움|suffering	BAN	5738022
+k:굉장하다|gigantic, huge	BAN	7856903
+k:교류|exchange	BAN	4895545
+k:교복|school uniform	BAN	45478
+k:교실|classroom	BAN	11276559
+k:교외|suburb, outskirts	BAN	11634233
+k:구경거리|attraction	BAN	57079
+k:구르다|roll	BAN	11927019
+k:구별|distinction	BAN	8321471
+k:구부리다|bend, curve	BAN	8321484
+k:구성|formation, organization	DROP
+k:구속|restriction, restraint	BAN	8058722
+k:구월|September	BAN	8012732
+k:구조|constitution, organization	DROP
+k:구체적|concrete	BAN	8336240
+k:국가|state, nation	BAN	10861646
+k:국내|domestic	BAN	312872
+k:국립|national	BAN	1387271
+k:국민|people, national	BAN	3511328
+k:국산|domestic	DROP
+k:국수|noodle	BAN	10094106
+k:국어|official language	BAN	7850719
+k:국회|National Assembly	DROP
+k:군대|military, troops	BAN	9839868
+k:굳어지다|harden, become solid	BAN	679995
+k:굽|hoof	BAN	12452915
+k:굽다|bake, roast	BAN	30479
+k:굽히다|bend	BAN	262378
+k:권력|power	BAN	11832158
+k:권리|right, authority	BAN	6071537
+k:권위|authority	BAN	772741
+k:귀국|homecoming	BAN	6586672
+k:귀여워하다|love, make a pet of	BAN	7240206
+k:귀찮다|bothersome	BAN	13132850
+k:규모|size, scale	BAN	8282134
+k:규칙|rule	BAN	11461779
+k:규칙적|regular	BAN	13033767
+k:귤|tangerine, mandarin orange	BAN	11938057
+k:그|that	BAN	41786
+k:그냥|as it is, as it stands	BAN	454063
+k:그네|swing	BAN	10805794
+k:그다지|little, not greatly	DROP
+k:그러게|right, I know	DROP
+k:그러니까|so, that's why	BAN	2539440
+k:그런|like that	BAN	252807
+k:그렇다|be so, be like that	BAN	66827
+k:그릇|bowl, dish	BAN	423222
+k:그리움|yearning, attachment	BAN	4834058
+k:그림자|shadow, silhouette	BAN	3070232
+k:그립다|miss	BAN	2015197
+k:그만두다|stop	BAN	10547355
+k:그중|among the rest, among them	BAN	12446071
+k:그쪽|there	BAN	2025918
+k:극복|conquest, subjugation	DROP
+k:근거|basis, grounds	BAN	13855308
+k:근교|suburb, outskirts	BAN	11649599
+k:근대|modern times	BAN	13650979
+k:근무|work	BAN	2323165
+k:근본|essence, base	BAN	8282297
+k:근처|vicinity, neighborhood	BAN	12082918
+k:글쎄|well, hm	DROP
+k:글쎄요|well, hm	DROP
+k:글자|letter, character	BAN	3071070
+k:금년|this year	BAN	243086
+k:금액|amount	BAN	3723869
+k:금지|ban	BAN	8256540
+k:급격히|rapidly	BAN	9458961
+k:급속히|rapidly	BAN	10096874
+k:긋다|draw (a line)	BAN	12510969
+k:기간|period, term	BAN	4028117
+k:기관|institution, organ	BAN	4841310
+k:기구|utensil, tool	BAN	1120884
+k:기념|commemoration, memory	BAN	69506
+k:기념일|anniversary	BAN	1208728
+k:기다|crawl, creep	BAN	6663444
+k:기대다|lean, rest	BAN	954152
+k:기도|prayer	DROP
+k:기둥|pillar, column	BAN	12675885
+k:기르다|breed, grow	BAN	5193502
+k:기반|base	BAN	870400
+k:기술|technology	BAN	273246
+k:기업|company, enterprise	BAN	6168777
+k:기여|contribution	BAN	8560921
+k:기울이다|lean, tilt	BAN	11452457
+k:기적|miracle, wonder	BAN	6336642
+k:기존|existing	DROP
+k:기지개|stretching	DROP
+k:기초|base, foundation	BAN	244347
+k:기침|cough	BAN	9365740
+k:기혼|married	BAN	1126713
+k:기획|planning	BAN	10900325
+k:김|steam	BAN	7112790
+k:까다|peel, hull	BAN	11232193
+k:깎다|peel	BAN	1880760
+k:깔끔하다|clean, neat	BAN	8416715
+k:깔다|lay out, spread	BAN	50099
+k:깨다|break, smash	BAN	8341592
+k:깨뜨리다|break, smash	BAN	3342878
+k:깨물다|bite	BAN	13007059
+k:꺼내다|take out, carry out	BAN	61524
+k:꺼지다|go out, be extinguished	BAN	1400101
+k:꺾다|break, snap	BAN	4449116
+k:껌|chewing gum	BAN	4552920
+k:꼬리|tail	BAN	2319753
+k:꼽다|count	BAN	2375974
+k:꽂다|put, stick in	BAN	274171
+k:꽂히다|be stuck	BAN	34536
+k:꾸리다|pack	BAN	10856991
+k:꿇다|kneel	BAN	11994209
+k:꿈꾸다|dream	BAN	2045451
+k:끊어지다|be cut off, snap	BAN	3022174
+k:끊임없이|incessantly, unceasingly	BAN	10803272
+k:끌다|pull	BAN	7143699
+k:끌어당기다|pull, draw	BAN	7226407
+k:끓이다|boil	BAN	13692647
+k:끝|end, final	BAN	5009132
+k:끝내|in the end, finally	BAN	1577749
+k:끝없다|endless, infinite	BAN	12438614
+k:끝없이|endlessly, infinitely	BAN	12793915
+k:끼다|hang, cloud over	DROP
+k:끼다|stick in, fasten	DROP
+k:끼우다|stick in, fasten	DROP
+k:끼치다|cause (trouble)	BAN	263708
+k:나누다|divide, split	BAN	10297316
+k:나다|come out, occur	BAN	3096424
+k:나르다|carry, transport	BAN	46084
+k:나뭇잎|leaf	BAN	268990
+k:나빠지다|get worse	BAN	1186711
+k:나서다|come out, come forward	BAN	687836
+k:나타내다|appear, turn up	DROP
+k:나흘|four days	BAN	11471612
+k:날개|wing	BAN	10233503
+k:날씬하다|slender, svelte	BAN	3468020
+k:날짜|date	BAN	8629197
+k:남기다|leave	BAN	6347962
+k:남북|north and south	BAN	12543344
+k:남자|man, male	BAN	320305
+k:남쪽|south, southern area	BAN	9387519
+k:낫다|recover, get well	BAN	1315900
+k:낮다|low	BAN	13302911
+k:낯설다|unknown, unfamiliar	BAN	4314776
+k:낳다|give birth, deliver	BAN	1882627
+k:내내|throughout	BAN	10136675
+k:내놓다|take out	BAN	27474
+k:내려놓다|take down, put down	BAN	305725
+k:내려다보다|look down, glance down	BAN	71255
+k:내려앉다|sit down on	BAN	11467682
+k:내려오다|step down	BAN	10592487
+k:내리다|fall, descend	BAN	8465417
+k:내버리다|dump, throw away	BAN	7537776
+k:내용|content, substance	BAN	8912398
+k:내쫓다|force out, drive out	BAN	11207814
+k:냉동|freezing	BAN	4578485
+k:냉정하다|cold, callous	BAN	7198672
+k:너머|beyond, over	BAN	6430612
+k:널다|hang out	BAN	6528610
+k:넘기다|pass, miss	BAN	5137178
+k:넘어가다|go over, cross	BAN	2019135
+k:넘어뜨리다|bring down, trip	BAN	7194949
+k:넘어오다|come over	BAN	3900470
+k:넣다|put, insert	BAN	2012149
+k:네모|four corners	DROP
+k:노려보다|glare, look sharply	BAN	275104
+k:노인|old person, the aged	BAN	1164819
+k:농산물|produce	BAN	8563947
+k:높이|high, aloft	BAN	8186066
+k:놔두다|put	BAN	45597
+k:눈동자|pupil	BAN	12409054
+k:눈물|tear	BAN	7406097
+k:눈부시다|dazzling, glaring	BAN	12831917
+k:눈치|tact, sense	BAN	2276704
+k:눕히다|lay	BAN	12983998
+k:느낌|feeling, sense	BAN	10545925
+k:늘어놓다|arrange, display	BAN	7131989
+k:늙다|become old, age	BAN	292584
+k:늦가을|late fall	BAN	11628200
+k:늦여름|late summer	BAN	11667701
+k:다|all, everything	BAN	260315
+k:다가서다|approach, become close	BAN	6660594
+k:다가오다|approach, come near	BAN	7127407
+k:다녀가다|come by, drop by	BAN	684740
+k:다듬다|trim, polish	BAN	6108303
+k:다리다|iron, press	BAN	11503480
+k:다리미|iron, flatiron	BAN	8619074
+k:다물다|shut (mouth)	BAN	7371570
+k:다지다|mince, chop	BAN	11327737
+k:단|just, merely	BAN	2361069
+k:단골|regular (shop)	BAN	8819596
+k:단단하다|hard	BAN	5988095
+k:단점|weakness, shortcoming	BAN	13645519
+k:단정하다|neat, tidy	BAN	12112056
+k:단지|just	BAN	2580751
+k:달래다|calm, pacify	BAN	3724831
+k:달려들다|pounce on	BAN	11440945
+k:달리|unlike	BAN	3722722
+k:달하다|reach	BAN	6554550
+k:닭고기|chicken	BAN	7217503
+k:담그다|soak	BAN	12766343
+k:담다|dish up	BAN	326896
+k:담백하다|light, plain	BAN	272444
+k:당기다|pull	BAN	7228311
+k:대가|price, payment	BAN	325217
+k:대강|outline, summary	BAN	11369982
+k:대개|most, majority	DROP
+k:대략|roughly, about	BAN	953278
+k:대변|feces, excrements	BAN	8307920
+k:대사|line	BAN	1112118
+k:대상|target, subject	BAN	11692975
+k:대신|substitute	BAN	700997
+k:대응|response	BAN	10765668
+k:대접|reception, treatment	BAN	2019122
+k:대처|management, dealing with	BAN	8051051
+k:대통령|president	BAN	11863354
+k:대표|representative	BAN	12027875
+k:대하다|face, confront	BAN	3129940
+k:대회|meeting, convention	BAN	8828079
+k:더욱더|all the more, even more	BAN	307776
+k:더욱이|besides	BAN	13540535
+k:던지다|throw	BAN	2014658
+k:덩어리|lump, mass	BAN	10609351
+k:덮다|cover	BAN	10540246
+k:데이트|date	BAN	332138
+k:도장|seal, stamp	BAN	3153225
+k:독|poison	BAN	8521110
+k:독립|independence	BAN	10107431
+k:독일|Germany	BAN	804242
+k:돌다|go round, rotate	BAN	32141
+k:돌려보내다|return	BAN	7163844
+k:돌아서다|turn	BAN	464274
+k:동그라미|circle	BAN	13008959
+k:동그랗다|circular, ball-shaped	BAN	10336051
+k:동기|same period	DROP
+k:동양인|Asian	BAN	10468040
+k:동화|fairy tale	BAN	1362077
+k:돼지|pig	BAN	7735721
+k:되살아나다|revive, come to life again	BAN	8257628
+k:되찾다|return, recover	BAN	288540
+k:두뇌|brain	BAN	5147344
+k:두드러지다|stick out, protrude	BAN	9280520
+k:두드리다|knock, tap	BAN	4707621
+k:두려움|fear	BAN	11950677
+k:두르다|put something around, wear	BAN	2640087
+k:둥글다|round	BAN	10510950
+k:뒤지다|go through, search through	BAN	2362125
+k:뒤쪽|back	BAN	284223
+k:드라마|drama	BAN	3690871
+k:드라이브|drive	BAN	6244422
+k:드러내다|expose	BAN	13046608
+k:들다|hold, take	BAN	10816675
+k:들어서다|step in	BAN	5648404
+k:들어주다|receive, accept	BAN	1415908
+k:들키다|be found	BAN	246269
+k:등|back	BAN	308517
+k:디자이너|designer	BAN	10667657
+k:따다|pick	BAN	2891805
+k:따라다니다|follow, shadow	BAN	2645499
+k:따라서|therefore, so	BAN	2406510
+k:따지다|question closely	DROP
+k:딱딱하다|hard	BAN	6845028
+k:땅속|underground	BAN	11858665
+k:땅콩|peanut	BAN	11639358
+k:때로|sometimes	BAN	3064280
+k:때리다|hit, beat	BAN	6138524
+k:떨다|shake, tremble	BAN	319732
+k:떨리다|tremble	BAN	5828534
+k:떨어뜨리다|drop	BAN	20447
+k:떨어지다|fall, drop	BAN	3204606
+k:똑바로|straight, upright	BAN	10861447
+k:똥|feces, excrement	BAN	1907723
+k:뚫다|dig, pierce	BAN	11899428
+k:뛰어나오다|run out	BAN	8166750
+k:뛰어내리다|jump down, leap down	BAN	7779292
+k:뛰어들다|jump into	BAN	11042317
+k:뜨다|float, buoy	BAN	6309882
+k:뜯다|tear off, rip	BAN	11816146
+k:띠다|take on, bear	BAN	54893
+k:마냥|infinitely	DROP
+k:마디|joint, knot	BAN	8416814
+k:마땅히|naturally	BAN	16365
+k:마련|preparation	BAN	6900264
+k:마르다|dry up	BAN	11459343
+k:마무리|end, finish	BAN	1589578
+k:마사지|massage	BAN	10213552
+k:마우스|mouse	BAN	3858098
+k:마음속|innermost thoughts, mind	BAN	265034
+k:마음씨|nature, disposition	BAN	11690219
+k:마중|pick up	BAN	10691948
+k:마찬가지|the same	BAN	2212
+k:마치다|complete, finish	BAN	611372
+k:마트|mart	BAN	509626
+k:막|violently, wildly	BAN	12716945
+k:막대기|stick, rod	BAN	1471421
+k:만약|supposing, in case	BAN	1175064
+k:만일|supposing	BAN	30739
+k:만일|supposing, in case	BAN	9851051
+k:만지다|touch	BAN	56278
+k:많아지다|increase, grow	BAN	3449396
+k:말기|end	BAN	11844630
+k:말다|roll, roll up	BAN	273007
+k:말리다|dry, make dry	BAN	9444455
+k:말씀|words	BAN	5760332
+k:맑다|clean, clear	BAN	7394786
+k:맘|mind, nature	BAN	3442345
+k:망가지다|be broken, be destroyed	BAN	285865
+k:망하다|be ruined, be destroyed	BAN	31463
+k:맞다|be beaten, be hit	BAN	274130
+k:맞서다|face, confront	BAN	9159027
+k:맞이하다|receive, accept	BAN	2951632
+k:맞히다|guess right, hit	BAN	1325836
+k:매|whip, rod	BAN	31040
+k:매다|tie, bind	BAN	3264672
+k:매달다|hang, dangle	BAN	8532089
+k:매달리다|hang on, cling	BAN	3509525
+k:매력|attraction	BAN	8560421
+k:매일|everyday	BAN	316072
+k:매체|medium	BAN	11327741
+k:맨|most, the very	DROP
+k:맺다|form, bear (fruit)	BAN	13783588
+k:먹이|feed	BAN	5222440
+k:멀쩡하다|intact, unharmed	BAN	7840712
+k:멎다|stop, cease	BAN	252188
+k:메우다|fill, fill up	BAN	17001
+k:면적|area	BAN	3343239
+k:명령|order, command	BAN	263062
+k:몇몇|some, several	BAN	1520736
+k:모|some, one	DROP
+k:모두|all	BAN	324425
+k:모습|appearance, figure	BAN	11732977
+k:모시다|serve, attend	BAN	10228712
+k:모양|shape	BAN	11203126
+k:모집|recruitment, collection	BAN	2892552
+k:목|neck	BAN	2930557
+k:목사|minister, priest	BAN	1935067
+k:목적|purpose	BAN	4910940
+k:몫|share, portion	BAN	937061
+k:몰려오다|crowd, throng	BAN	7112596
+k:몹시|much, extremely	BAN	5848372
+k:못지않다|no less than, as good as	BAN	299606
+k:몽땅|all, entirely	BAN	249724
+k:묘사|description, portrayal	BAN	2984397
+k:무기|weapon, arms	BAN	2281747
+k:무덤|grave	BAN	319580
+k:무려|as many as, whopping	BAN	20600
+k:무사히|safely	BAN	11241330
+k:무용|dance	BAN	7342516
+k:묵다|stay, lodge	BAN	1137969
+k:묶다|tie, bind	BAN	1913102
+k:문구점|stationery store	BAN	1344896
+k:물감|paint, dye	BAN	1224044
+k:물결|wave	BAN	10776825
+k:물질적|material	BAN	2270087
+k:뭉치다|unite, band together	BAN	12667805
+k:뭘|not at all	DROP
+k:뮤지컬|musical	BAN	25395
+k:미끄러지다|slip, skid	BAN	8772432
+k:미니|mini	BAN	12648573
+k:미성년자|minor	BAN	8159697
+k:미움|hate, hatred	BAN	1394
+k:미치다|reach	BAN	9439851
+k:민족|people, ethnic group	BAN	36513
+k:민주주의|democracy	BAN	7096894
+k:믿다|believe, trust	BAN	307653
+k:밉다|hateful	BAN	9145812
+k:및|besides, as well as	DROP
+k:바라보다|look, stare	BAN	276545
+k:바로잡다|straighten, adjust	BAN	2540455
+k:바르다|apply, spread	BAN	31077
+k:바르다|straight, upright	BAN	3728130
+k:바위|rock, boulder	BAN	2819635
+k:바지|pants	BAN	6558420
+k:바퀴|wheel	BAN	2548289
+k:박다|hammer, ram	BAN	12072673
+k:박사|doctoral degree, Ph.D.	BAN	8052501
+k:반납|return	BAN	2833973
+k:반달|half moon	BAN	248130
+k:반영|reflection	BAN	11370136
+k:반장|head, chief	BAN	10738309
+k:반죽|dough	BAN	11733037
+k:반지|ring	BAN	5985459
+k:반품|return	BAN	7295751
+k:발가락|toe	BAN	11251359
+k:발걸음|step, pace	BAN	7043255
+k:발급|issue	BAN	7999758
+k:발꿈치|heel	BAN	8988390
+k:발목|ankle	BAN	10360560
+k:발바닥|sole	BAN	12650656
+k:발자국|footprint, footmark	BAN	4013494
+k:발표회|meeting, conference	BAN	7045706
+k:밝다|light, brilliant	BAN	4910956
+k:방송사|broadcasting company	BAN	11868519
+k:방울|drop	BAN	1938830
+k:방해|disturbance	BAN	3576827
+k:배부르다|full	BAN	3675901
+k:배송|delivery	BAN	272674
+k:배우자|spouse	BAN	13324781
+k:뱃속|mind, stomach	BAN	1841519
+k:뱉다|spit	BAN	6228578
+k:번화하다|bustling, busy	BAN	11151731
+k:벌금|fine, penalty	BAN	1324215
+k:벌떡|suddenly	BAN	10827869
+k:벌리다|spread	BAN	9928343
+k:벌어지다|widen	BAN	8777628
+k:벌이다|kick off, start	BAN	2171287
+k:범위|scope, range	BAN	11813691
+k:범인|criminal, offender	BAN	6454747
+k:벗기다|take off	BAN	2033725
+k:벨|bell	BAN	9960797
+k:변동|change, fluctuation	BAN	1134497
+k:변하다|change, turn	BAN	1028269
+k:변화|change	BAN	4665391
+k:별다르다|particular, special	BAN	2892661
+k:별로|specially, particularly	DROP
+k:병실|ward, hospital room	BAN	539141
+k:보고|report	BAN	9688045
+k:보관|safekeeping, custody	BAN	7407110
+k:보급|diffusion, distribution	BAN	49766
+k:보라색|violet, purple	BAN	1166609
+k:보람|worth, reward	BAN	57003
+k:보수|pay, reward	BAN	3185865
+k:보안|security	BAN	11481726
+k:보조|help, subsidy	BAN	4016340
+k:보행자|pedestrian, walker	BAN	12021156
+k:복수|revenge	BAN	8500396
+k:복습|review	BAN	4314108
+k:복용|taking, dosing oneself	BAN	8407331
+k:볶다|stir-fry	BAN	12699259
+k:본래|origin	BAN	8148361
+k:본인|I, me	DROP
+k:본질|essence, nature	BAN	5730907
+k:볼거리|attraction, sight	BAN	953184
+k:볼일|business, things to do	BAN	2647582
+k:봉사|service, serving	BAN	456071
+k:봉지|bag, pouch	BAN	2478232
+k:부|wealth, fortune	BAN	317465
+k:부담|burden, obligation	BAN	267184
+k:부드럽다|soft, smooth	BAN	5725385
+k:부딪치다|hit, bump	BAN	2259569
+k:부러지다|break, be broken	BAN	73376
+k:부르다|call for, call out for	BAN	59159
+k:부르다|full (stomach)	BAN	626955
+k:부리다|do, perform	DROP
+k:부부|couple, married couple	BAN	4664299
+k:부분|part	BAN	294423
+k:부수다|break, smash	BAN	518315
+k:부위|region	BAN	11205580
+k:부자|father and son	BAN	5836085
+k:부족|tribe	BAN	11019905
+k:부처|Buddha	DROP
+k:부츠|boot	BAN	8222960
+k:부치다|fry, griddle	BAN	2006507
+k:분단|partition, division	BAN	12406201
+k:분류|sorting, classification	BAN	5737614
+k:분명하다|distinct	BAN	49439
+k:분수|fountain	BAN	12965001
+k:분야|field, sphere	BAN	12715465
+k:분포|distribution	BAN	6698178
+k:불가능|impossibility	BAN	12426368
+k:불교|Buddhism	DROP
+k:불규칙|irregularity	BAN	303224
+k:불꽃|flame	BAN	272153
+k:불다|blow	BAN	9770951
+k:불러일으키다|arouse, bring about	BAN	307936
+k:불리다|soak, sodden	BAN	10552754
+k:불쌍하다|pitiful, pathetic	BAN	11423915
+k:불안|uneasiness, anxiety	BAN	8017803
+k:불평등|inequality, disparity	BAN	10131994
+k:붓다|swell, be swollen	BAN	8671937
+k:붙이다|stick, paste	BAN	1595391
+k:붙잡히다|be caught	BAN	61624
+k:블라우스|blouse	BAN	12258122
+k:비결|secret, know-how	BAN	1952035
+k:비교적|comparative	BAN	3378022
+k:비기다|tie	BAN	8264509
+k:비명|scream, shriek	BAN	11220934
+k:비법|secret, magic formula	BAN	4910184
+k:비용|cost, expense	BAN	3698150
+k:비우다|empty	BAN	3426308
+k:비중|weight, importance	BAN	13128391
+k:비추다|shine, illuminate	BAN	241193
+k:비치다|shine	BAN	10654870
+k:비판적|critical	BAN	10463188
+k:빈자리|empty seat	BAN	10910460
+k:빌다|pray, wish	BAN	5776334
+k:빗|comb, hairbrush	BAN	10004618
+k:빗물|rainwater	BAN	11757664
+k:빗방울|raindrop, rain	BAN	4795395
+k:빚다|make, mould	BAN	1582614
+k:빛나다|shine	BAN	1742320
+k:빠뜨리다|drop, let fall into	BAN	66207
+k:빠짐없이|without exception	BAN	12677045
+k:빨다|suck, puff on	BAN	7743536
+k:빨다|wash, clean	BAN	6850870
+k:빼다|take out, draw	BAN	263832
+k:뺨|cheek	BAN	296254
+k:뼈|bone	BAN	11024063
+k:뽑히다|be pulled, be picked	BAN	48160
+k:뿌리|root	BAN	3501315
+k:뿌리치다|shake off	BAN	7791558
+k:사고방식|way of thinking, mindset	BAN	2579998
+k:사기|swindling, fraud	BAN	10888792
+k:사내|man	BAN	270206
+k:사들이다|buy up, lay in	BAN	311006
+k:사랑스럽다|lovely, adorable	BAN	8510959
+k:사립|private	BAN	1936354
+k:사망|death, passing away	BAN	42063
+k:사물|object, thing	BAN	308074
+k:사상|thought, ideology	BAN	6118729
+k:사용|use, usage	BAN	680835
+k:사용자|user, consumer	BAN	10234860
+k:사월|April	BAN	8133380
+k:사이|space, distance	BAN	2535339
+k:사장|president, chief executive	BAN	12990769
+k:사회자|host, master of ceremonies	BAN	40993
+k:살림|housekeeping	BAN	8052620
+k:살아나다|revive, return to life	BAN	12892054
+k:살짝|stealthily, secretly	BAN	2659558
+k:살펴보다|examine, check	BAN	323033
+k:살피다|examine, check	BAN	10695898
+k:삼키다|swallow	BAN	39800
+k:상관|relation, concern	BAN	9131511
+k:상담|consultation, counseling	BAN	8057806
+k:상대방|counterpart	BAN	13756494
+k:상대적|relative	BAN	7515144
+k:상승|rise, increase	BAN	3562468
+k:상식|common sense	BAN	7009683
+k:상처|wound, scar	BAN	238746
+k:상하다|go bad, spoil	BAN	264827
+k:새기다|carve, engrave	BAN	5790505
+k:새다|leak, escape	BAN	10876156
+k:새다|dawn	BAN	2834019
+k:새로이|newly	BAN	606400
+k:새삼|anew, afresh	BAN	11472055
+k:색다르다|unusual, unconventional	BAN	10763166
+k:생각|thought	BAN	6246924
+k:생기|life, liveliness	BAN	1110752
+k:생김새|appearance, looks	BAN	1533064
+k:생산|production	BAN	8512947
+k:생생하다|fresh	BAN	387571
+k:생존|survival	BAN	794184
+k:생활|life	BAN	2782765
+k:샴푸|shampoo	BAN	10860514
+k:서|west	BAN	1223057
+k:서늘하다|cool, chilly	BAN	1723813
+k:서류|document, papers	BAN	273040
+k:서른|thirty	BAN	3954016
+k:서양|the West	BAN	26040
+k:서쪽|west	BAN	10092056
+k:선거|election	BAN	11104537
+k:선배|senior, veteran	BAN	241259
+k:선선하다|cool, refreshing	BAN	8511269
+k:선진|advanced	BAN	314536
+k:설립|establishment, foundation	BAN	8576200
+k:설마|surely not	BAN	12198543
+k:설정|set-up	BAN	9709477
+k:성립|formation, establishment	BAN	11801607
+k:성실|faithfulness, sincerity	BAN	11617965
+k:성장|growth	BAN	11501361
+k:성적|record, results	BAN	5752152
+k:성함|name	BAN	11489675
+k:세계|world, universe	BAN	429380
+k:세계화|globalization	BAN	5496549
+k:세대|generation	BAN	247583
+k:세련되다|polished, refined	BAN	7856428
+k:세로|height, length	BAN	7508450
+k:세미나|seminar	BAN	10798708
+k:세상|world	BAN	2642016
+k:세우다|pick up, raise up	BAN	2360517
+k:세월|time	BAN	2304085
+k:세일|sale	BAN	60133
+k:세탁|washing, laundry	BAN	2646758
+k:세트|set	BAN	3031248
+k:소극적|passive	BAN	8253339
+k:소나기|shower	BAN	11610169
+k:소매|sleeve	BAN	63330
+k:소문나다|be well known, be rumored	BAN	390703
+k:소비자|consumer	BAN	8563613
+k:소요|requirement	DROP
+k:소원|wish, hope	BAN	7537893
+k:소유|ownership, possession	BAN	8388955
+k:속담|adage, old saying	BAN	11880842
+k:속옷|underwear	BAN	3015360
+k:손길|hand	BAN	8254586
+k:손목|wrist	BAN	45293
+k:손바닥|palm	BAN	11576103
+k:손잡이|handle, grip	BAN	4703700
+k:손질|care, upkeep	BAN	2636068
+k:손톱|fingernail	BAN	10665439
+k:솟다|soar	BAN	11602330
+k:송이|bunch, cluster	BAN	13812684
+k:쇠|iron	BAN	9387802
+k:쇼|show	BAN	71435
+k:수|number, figure	BAN	7737483
+k:수고|trouble, effort	BAN	243450
+k:수단|means, method	BAN	8462493
+k:수도|water supply, waterworks	BAN	11463654
+k:수만|tens of thousands	BAN	7841880
+k:수면|sleep	BAN	2811557
+k:수명|lifespan, lifetime	BAN	9344910
+k:수수료|commission, fee	BAN	4731156
+k:수요|demand	BAN	25159
+k:수용|acceptance	BAN	12934579
+k:수입|earning, income	BAN	8746571
+k:수입|import	BAN	23557
+k:수입품|imports	BAN	8039563
+k:수정|modification, amendment	BAN	12676392
+k:수출|export	BAN	8579083
+k:수표|check	BAN	40245
+k:숙녀|lady	BAN	6311054
+k:순서|order, sequence	BAN	256523
+k:순진|innocence	BAN	9842408
+k:숨지다|die	DROP
+k:쉿|shush	DROP
+k:스님|Buddhist monk	DROP
+k:스위치|switch	BAN	11350661
+k:스케줄|schedule	BAN	3852314
+k:스튜디오|studio	BAN	14021172
+k:슬리퍼|slipper	BAN	10898787
+k:승무원|crew member	BAN	11592275
+k:시골|rural area, countryside	BAN	8756206
+k:시기|time, period	BAN	713809
+k:시다|sour	BAN	620109
+k:시디|compact disc	BAN	20548
+k:시선|eyes, gaze	BAN	13123001
+k:시설|facility, installation	BAN	291689
+k:시스템|system	BAN	8014068
+k:시어머니|mother-in-law	BAN	1030065
+k:시원하다|cool	BAN	5958344
+k:시일|time, period	BAN	434192
+k:시절|days, the time	BAN	8529579
+k:시중|market	BAN	8850233
+k:시집|husband's home	BAN	1752576
+k:시청자|viewer	BAN	10266458
+k:시키다|order	BAN	26622
+k:식다|cool, cool down	BAN	12055741
+k:식물|plant	BAN	6680098
+k:식빵|sliced bread	BAN	8327922
+k:식탁|dining table	BAN	12335993
+k:식히다|cool down	BAN	7961665
+k:신경|nerve	BAN	6251976
+k:신고|declaration	BAN	10653487
+k:신다|put on, wear	BAN	2654468
+k:신부|Father, Catholic priest	BAN	322211
+k:신분|status, rank	BAN	10946028
+k:신세대|new generation	BAN	269197
+k:신앙|faith, religious belief	BAN	5367537
+k:신청|application	BAN	13941134
+k:신청서|application form	BAN	28960
+k:신체|body	BAN	13044045
+k:신체적|physical	BAN	9849533
+k:싣다|load, lade	BAN	43114
+k:실력|ability, capability	BAN	11176891
+k:실천|practice, action	BAN	3120701
+k:실현|realization	BAN	3096405
+k:싫다|disgusting, distasteful	DROP
+k:싫증|boredom, weariness	BAN	12982769
+k:심다|plant	BAN	11876523
+k:심사|examination, evaluation	BAN	242408
+k:심장|heart	BAN	11240471
+k:심정|feeling, thought	BAN	10272884
+k:싱겁다|not salty, flat	BAN	8850252
+k:싸움|fight, quarrel	BAN	1107857
+k:쌓다|pile, heap	BAN	12069671
+k:썩다|decay, rot	BAN	19579
+k:썰다|slice, cut	BAN	5136086
+k:쏘다|shoot	BAN	7127278
+k:쑥스럽다|awkward, shy	BAN	7999619
+k:쓰러지다|fall, collapse	BAN	13320310
+k:쓸데없다|needless, useless	BAN	239686
+k:씌우다|put something on, cover	BAN	2932146
+k:씨|seed	BAN	11580726
+k:씹다|chew, masticate	BAN	5064702
+k:아가|baby	BAN	3572020
+k:아냐|no, nope	BAN	847123
+k:아드님|your son	BAN	274394
+k:아래쪽|lower part, downward	BAN	8558138
+k:아쉬움|frustration, regret	BAN	3050622
+k:아이고|oh my	BAN	9588039
+k:아저씨|mister	BAN	13935532
+k:아줌마|ma'am, auntie	BAN	10649220
+k:악화|aggravation, worsening	BAN	268691
+k:안내문|letter of notice, notice	BAN	1536813
+k:안다|embrace, hug	BAN	11467208
+k:안되다|pitiful, poor	BAN	7861162
+k:안약|eyewash, eyewater	BAN	2134427
+k:안전띠|safety belt	BAN	30934
+k:안정|stability, equilibrium	BAN	10090167
+k:앉히다|seat	BAN	251302
+k:알려지다|become known	BAN	8259939
+k:알아맞히다|guess correctly	BAN	12651106
+k:알아보다|investigate, examine	BAN	11371814
+k:앓다|be sick, suffer	BAN	5733197
+k:암|cancer, tumor	BAN	8999681
+k:앞뒤|front and back	BAN	10476855
+k:앞서다|go ahead, head	BAN	2264200
+k:앞쪽|front, forward	BAN	4573429
+k:애정|love, affection	BAN	2539530
+k:액수|sum, amount	BAN	5696459
+k:야간|night	BAN	244816
+k:야옹|meow	BAN	13472899
+k:야외|field	DROP
+k:야하다|erotic, racy	DROP
+k:약점|weakness, shortcoming	BAN	12018691
+k:약품|medicine, drug	BAN	6664432
+k:약혼녀|fiancee, bride-to-be	BAN	11212360
+k:약혼자|fiance, fiancee	BAN	12479252
+k:양말|sock	BAN	3030974
+k:양배추|cabbage	BAN	6590472
+k:양식|mode, form	BAN	13647133
+k:양옆|both sides	BAN	9083959
+k:양파|onion	BAN	13788714
+k:어기다|break, infringe	BAN	61583
+k:어르신|elder, senior	BAN	12213725
+k:어색하다|awkward, embarrassing	BAN	10684141
+k:어저께|yesterday	BAN	6657928
+k:어쩐지|somehow	BAN	12056744
+k:어찌하다|do what, how to do	DROP
+k:억울하다|unfair, wronged	BAN	7410046
+k:언론|press, media	BAN	246848
+k:얹다|place, lay	BAN	3618608
+k:얼리다|freeze	BAN	6660390
+k:엉덩이|butt, buttocks	BAN	3725534
+k:엉뚱하다|odd, absurd	BAN	11207589
+k:엊그제|some time ago	BAN	2177553
+k:여보|honey, dear	BAN	11846575
+k:여보세요|hello, hi	BAN	9350804
+k:여전히|still, as before	BAN	6318273
+k:역사상|in history	BAN	49223
+k:역시|also, as well	BAN	12417076
+k:엮다|weave, braid	BAN	1882067
+k:연|year	BAN	9767299
+k:연간|annual, yearly	BAN	8050423
+k:연구원|researcher	BAN	10210052
+k:연구자|researcher	BAN	10210053
+k:연극|play, drama	BAN	4678409
+k:연기|delay, postponement	BAN	1152258
+k:연기|smoke	BAN	40673
+k:연기|acting, performance	BAN	1953495
+k:연속|continuity	BAN	13479707
+k:연장|extension, prolongation	BAN	280777
+k:연체|overdue, arrearage	BAN	2796780
+k:연출|production, direction	BAN	11023105
+k:열기|heat, hotness	BAN	13353157
+k:열리다|open, be opened	BAN	6169347
+k:열중|absorption, immersion	BAN	10856494
+k:엿보다|peep, look furtively	BAN	10231782
+k:영|zero	BAN	10782095
+k:영상|picture, image	BAN	1104791
+k:영역|territory, domain	BAN	10552084
+k:영혼|soul, spirit	BAN	6172570
+k:예금|deposit, making a deposit	BAN	13107990
+k:예비|reserve, stock	BAN	72808
+k:예상|forecast, expectation	BAN	13118094
+k:옛|old, ancient	BAN	247485
+k:옛날|past, ancient times	BAN	14027678
+k:옛날이야기|old story	BAN	10345171
+k:오늘날|today, these days	BAN	3778979
+k:오른편|right	BAN	2408217
+k:오월|May	BAN	39949
+k:온몸|whole body	BAN	12089949
+k:올라타다|get on	BAN	2774816
+k:올려놓다|put something on	DROP
+k:올려다보다|look up	BAN	5937009
+k:올리다|increase, raise	BAN	5851670
+k:올바르다|proper, honest	BAN	1442244
+k:외로움|loneliness	BAN	13648438
+k:외아들|only son	BAN	240151
+k:외할머니|maternal grandmother	BAN	7868269
+k:요|mattress, sleeping mat	BAN	12648525
+k:요소|element, component	BAN	5014498
+k:용|dragon	BAN	12176117
+k:용건|business, things to do	BAN	2323138
+k:용기|courage, guts	BAN	246326
+k:용도|use, purpose	BAN	6169118
+k:용돈|pocket money, allowance	BAN	10226567
+k:우물|well	BAN	7148576
+k:우수|excellence, superiority	BAN	10733840
+k:우울|depression, melancholy	BAN	8032770
+k:우주|the universe	BAN	27038
+k:우측|right, right side	BAN	569284
+k:우편물|mail	BAN	10217153
+k:우편함|mailbox	BAN	10225585
+k:운명|fate, destiny	BAN	14098957
+k:운영|operation, management	BAN	1316489
+k:운행|running, operation	BAN	2280272
+k:울리다|ring, sound	BAN	9271359
+k:울음소리|crying sound	BAN	11689232
+k:움직임|movement, motion	BAN	11431781
+k:웃음|smile, laughter	BAN	12965003
+k:워낙|too, excessively	BAN	1577765
+k:원|won (currency)	DROP
+k:원래|origin	BAN	8148982
+k:원룸|studio	BAN	8303832
+k:원만하다|mild, good-tempered	BAN	61074
+k:웬만하다|tolerable, passable	BAN	2420480
+k:위기|crisis, emergency	BAN	7856513
+k:위험|danger, hazard	BAN	11104325
+k:유도|inducement, guidance	BAN	6518516
+k:유료|paid, fee-charging	BAN	6245761
+k:유머|humor, joke	BAN	875560
+k:유물|relic, remains	BAN	11500495
+k:유월|June	BAN	8058409
+k:유일|sole	BAN	10893511
+k:유적|remains, ruins	BAN	6028260
+k:유지|keeping, maintaining	BAN	7294064
+k:유치원|kindergarten	BAN	13017566
+k:유치하다|attract, invite	BAN	6209981
+k:유혹|enticement, lure	BAN	11207505
+k:육교|overpass	BAN	4338785
+k:육체|body	BAN	5323427
+k:육체적|physical	BAN	12079586
+k:은혜|favor, kindness	BAN	869466
+k:음료수|beverage, drink	BAN	2912598
+k:음악회|music concert	BAN	8055792
+k:음주|drinking (alcohol)	BAN	2900385
+k:응급실|ER, emergency room	BAN	2660343
+k:응답|response	BAN	294346
+k:의류|clothes, clothing	BAN	940564
+k:의무적|mandatory	BAN	1516004
+k:의문|doubt, question	BAN	7514158
+k:의복|clothes, garment	BAN	11741230
+k:의사|mind, intention	BAN	1386698
+k:의식|consciousness	BAN	6295623
+k:의욕|volition, zeal	BAN	8274669
+k:의존|dependence, reliance	BAN	13775031
+k:의지|will, volition	BAN	323114
+k:이|tooth	BAN	250961
+k:이|two	BAN	11692509
+k:이날|this day, that day	BAN	2029
+k:이내|soon, promptly	BAN	3594737
+k:이대로|as it is	BAN	61106
+k:이동|movement, migration	BAN	9681867
+k:이때|this time, this moment	BAN	6032
+k:이력서|curriculum vitae	BAN	1281145
+k:이루다|form, make	BAN	2044675
+k:이른바|as they say, so-called	BAN	2953699
+k:이모|aunt	BAN	1025438
+k:이민|emigration	BAN	12330869
+k:이별|parting, separation	BAN	28674
+k:이사|house-moving, removal	BAN	11776331
+k:이상|or more, and over	BAN	8937234
+k:이성|reason	BAN	8865760
+k:이왕|already, now that	BAN	6353343
+k:이윽고|soon afterward, in a while	BAN	38260
+k:이자|interest	BAN	2631442
+k:이제야|only now	BAN	773314
+k:이하|and below, and less	BAN	280612
+k:이해|understanding	BAN	10496746
+k:이해관계|interests	BAN	10900185
+k:이혼|divorce	BAN	4363329
+k:인간|human, human being	BAN	322216
+k:인공|artificial	BAN	14030443
+k:인쇄|printing	BAN	10094388
+k:인연|fate, connection	BAN	11386803
+k:인원|personnel	BAN	11212389
+k:인정|human feelings	BAN	9200853
+k:인하|decrease, reduction	BAN	56562
+k:인형|doll	BAN	11244908
+k:일단|first, in the first place	BAN	5352577
+k:일등|first, first class	BAN	6269653
+k:일반|general, ordinary	BAN	3446609
+k:일상적|ordinary	BAN	2784292
+k:일시적|temporary, transient	BAN	247278
+k:일으키다|raise someone up, pick up	BAN	6659560
+k:일일이|one at a time, separately	BAN	12500644
+k:일자리|job	BAN	4498692
+k:일정|fixed, constant	BAN	454491
+k:일정|program, schedule	BAN	9640880
+k:일체|entirely, wholly	BAN	11223312
+k:일치|accord, agreement	BAN	315234
+k:일행|party, company	BAN	17612
+k:일회용|disposable, throwaway	BAN	1183661
+k:일회용품|disposable, throwaway	BAN	12169829
+k:일흔|seventy	BAN	5371712
+k:읽히다|be read	BAN	68109
+k:임시|provisional	BAN	6865877
+k:입구|entrance, entry	BAN	4573431
+k:입히다|dress, clothe	BAN	277430
+k:잎|leaf	BAN	291427
+k:자|letter, character	BAN	3907194
+k:자격|qualification	BAN	322794
+k:자격증|license, certificate	BAN	8052210
+k:자극|stimulus, stimulation	BAN	9484798
+k:자랑|boast, brag	BAN	42794
+k:자본|capital, fund	BAN	279798
+k:자세하다|detailed, minute	BAN	681280
+k:자신감|self-assurance, confidence	BAN	8535327
+k:자연스럽다|natural, unaffected	BAN	10823896
+k:자연적|natural	BAN	283062
+k:자연히|naturally	BAN	312686
+k:자원|resource, material	BAN	12960127
+k:자유|freedom	BAN	12565165
+k:작곡|composition	BAN	272980
+k:작동|operation	BAN	8545115
+k:작성|writing, filling in	BAN	8198297
+k:작용|working, function	BAN	2540935
+k:작품|product, production	DROP
+k:잔뜩|full, fully	BAN	716121
+k:잘되다|go well	BAN	322603
+k:잘리다|be cut, be severed	BAN	289646
+k:잘못|wrongly, incorrectly	BAN	12600519
+k:잠깐|while, moment	BAN	12604556
+k:잡다|hold, grab	BAN	1026573
+k:잡히다|be arrested, be held	BAN	1027512
+k:장관|minister	BAN	301296
+k:장례식|funeral	BAN	681046
+k:장수|longevity	BAN	10138691
+k:장인|father-in-law	BAN	8321614
+k:장점|strength	BAN	2418455
+k:재다|measure	BAN	270131
+k:재산|asset, property	BAN	6953194
+k:재판|trial	BAN	11559603
+k:재학|enrollment	BAN	2431169
+k:잼|jam	BAN	5729187
+k:저것|that	BAN	276544
+k:저금|saving, savings	BAN	2359224
+k:저급|low-grade	BAN	13087198
+k:저기|that place	BAN	44796
+k:저런|that, that kind of	BAN	301394
+k:저렇다|that, like that	BAN	38683
+k:저렴하다|cheap	BAN	6246142
+k:저마다|each	BAN	3895086
+k:저분|that person (polite)	BAN	295784
+k:저울|scale	BAN	298311
+k:저지르다|commit, make	BAN	301787
+k:저쪽|that side, that way	BAN	49752
+k:적극적|active	BAN	324016
+k:적다|little, a little	BAN	5099604
+k:적어지다|drop, fall	BAN	61519
+k:적용|application	BAN	12125782
+k:적절하다|right, appropriate	BAN	6528524
+k:전국적|nationwide	BAN	300760
+k:전국적|national, nationwide	BAN	1387270
+k:전날|previous day	BAN	11440938
+k:전망|view	BAN	309853
+k:전원|power, socket	BAN	9477383
+k:전쟁|war	BAN	6003767
+k:절대로|never, absolutely	BAN	1670005
+k:절대적|absolute	BAN	10489867
+k:절대적|absolute, complete	BAN	10210562
+k:절망|despair	BAN	328954
+k:접속|connection	BAN	8944759
+k:접어들다|arrive, enter	DROP
+k:접촉|contact	BAN	260002
+k:젓다|stir	BAN	289831
+k:정거장|stop, station	BAN	3722763
+k:정기|periodic	BAN	11362951
+k:정기적|periodic	BAN	11711671
+k:정도|degree	BAN	12717155
+k:정류장|stop	BAN	3135938
+k:정면|front	BAN	1877552
+k:정부|government	BAN	6627017
+k:정상|normality, normalcy	BAN	12991435
+k:정수기|water purifier	BAN	10250696
+k:정신적|mental	BAN	8012599
+k:정원|capacity	BAN	12162439
+k:정착|settlement	BAN	22328
+k:정치인|politician	BAN	291605
+k:정치적|political	BAN	7856568
+k:정하다|decide	BAN	7338048
+k:제공|offer	BAN	12936947
+k:제도|institution, system	BAN	58043
+k:제목|title	BAN	8329233
+k:제법|quite, fairly	BAN	2585749
+k:제시|presentation, showing	BAN	12878342
+k:제시간|schedule, time	DROP
+k:제일|first	BAN	456157
+k:제자|disciple, pupil	BAN	6393197
+k:제작|production	BAN	10834224
+k:제출|submission	BAN	619128
+k:조끼|vest	BAN	8888191
+k:조상|ancestor	BAN	12732822
+k:조심|caution, carefulness	BAN	5746775
+k:조작|operation, manipulation	BAN	266018
+k:졸업생|graduate	BAN	2952260
+k:좁히다|narrow	BAN	60141
+k:종류|kind, sort	BAN	5171710
+k:종아리|calf	BAN	2474234
+k:종이|paper	BAN	2660853
+k:종이컵|paper cup	BAN	2188534
+k:좌측|left, left side	BAN	40343
+k:죄|guilt, sin	BAN	11521535
+k:주고받다|exchange	BAN	7681765
+k:주름|wrinkle	BAN	569058
+k:주먹|fist	BAN	11816059
+k:주무시다|sleep (honorific)	BAN	3177849
+k:주식|share, stock	BAN	38478
+k:주의|caution	BAN	10699055
+k:주인공|main character	BAN	2056438
+k:주전자|kettle	BAN	12854074
+k:죽다|die	BAN	7911039
+k:죽음|death	BAN	3387152
+k:줄|rope, string	BAN	5725394
+k:줄기|trunk, stem	BAN	10749715
+k:줄어들다|diminish	BAN	8246955
+k:줄이다|turn down, reduce	BAN	396215
+k:줍다|pick up	BAN	5241224
+k:중단|suspension	BAN	8382673
+k:중독|addiction, poisoning	BAN	10572663
+k:중부|central	BAN	9076146
+k:즉|that is	BAN	42501
+k:증가|growth, rise	BAN	269979
+k:지금껏|until now, so far	BAN	11815547
+k:지나가다|pass, go by	BAN	43209
+k:지나다|pass, elapse	BAN	7021243
+k:지나치다|extreme, severe	BAN	2699263
+k:지난번|last time, the other day	BAN	2025909
+k:지니다|keep	BAN	3724467
+k:지방|fat	BAN	2912832
+k:지출|expense, expenditure	BAN	295939
+k:지폐|bill	BAN	21103
+k:직후|right after	BAN	62588
+k:진동|vibration	BAN	12227581
+k:진로|course	BAN	10071491
+k:진출|expansion	BAN	10105293
+k:진하다|thick, strong	BAN	306656
+k:진행자|host, emcee	BAN	12881974
+k:질서|order	BAN	12927486
+k:짐승|animal, beast	BAN	6376052
+k:집다|pick up	BAN	11645239
+k:집단|group, body	BAN	70730
+k:집어넣다|put in	BAN	272791
+k:짓|act	BAN	3986996
+k:짓다|make	DROP
+k:짚다|lean on	BAN	324414
+k:짜다|build, make	DROP
+k:짝수|even number	BAN	11803443
+k:쫓아가다|chase after	BAN	11251609
+k:쫓아내다|throw out, kick out	BAN	6710698
+k:쫓아다니다|follow	BAN	11372742
+k:쫓아오다|come after	BAN	3724938
+k:찌르다|pierce, poke	BAN	11047977
+k:찍다|take (a photo)	BAN	2912649
+k:찢다|tear, rip	BAN	2539053
+k:차다|wear	BAN	2870632
+k:착하다|kind, generous	BAN	1160879
+k:창구|counter, window	BAN	11689092
+k:창피|embarrassment, shame	BAN	6375843
+k:찾아다니다|go around	DROP
+k:찾아보다|look up, search	BAN	3877915
+k:채우다|fill	BAN	3565108
+k:채택|selection, choice	BAN	8147230
+k:챙기다|pack, take care of	BAN	1847844
+k:천국|heaven	BAN	3501319
+k:천장|ceiling	BAN	278777
+k:천주교|Catholicism	DROP
+k:철|good sense	DROP
+k:철도|rail, railroad	BAN	8351423
+k:첫|first	BAN	3312220
+k:체면|face, honor	BAN	917547
+k:초대장|invitation	BAN	7973037
+k:초록색|green	BAN	53528
+k:총|gun, rifle	DROP
+k:총|total	BAN	3060628
+k:촬영|shooting	BAN	4497529
+k:최고|the highest, top	BAN	9945083
+k:최선|the best	BAN	28805
+k:최소|the least, the fewest	BAN	33907
+k:최신|latest, newest	BAN	12455333
+k:최저|the lowest, bottom	BAN	268952
+k:최종|the last, the final	BAN	18616
+k:추위|cold, chill	BAN	587949
+k:추진|propulsion, pushing	DROP
+k:추측|guess	BAN	2330058
+k:축하|congratulations	BAN	1099156
+k:출근|going to work	BAN	1805062
+k:출산|childbirth	BAN	12345833
+k:출연|appearing	BAN	9435537
+k:출입|going in and out, entry	BAN	9367461
+k:출입국|immigration	BAN	9369117
+k:출현|appearance	BAN	13718587
+k:충돌|collision, clash	BAN	11507588
+k:취하다|be drunk, be intoxicated	BAN	1024057
+k:취향|taste, preference	BAN	8080338
+k:측면|side	BAN	14071630
+k:치다|hit, strike	BAN	239172
+k:침|saliva	BAN	2321311
+k:커지다|get bigger, grow	BAN	9939280
+k:켜다|light, ignite	BAN	11730170
+k:코스|course	BAN	11797302
+k:코트|court	BAN	12089633
+k:쿵|thump, thud	BAN	9938704
+k:큰어머니|aunt	BAN	6071712
+k:키스|kiss	BAN	7775337
+k:타다|burn	BAN	3825992
+k:타다|mix, add	BAN	9971736
+k:타다|receive	BAN	607983
+k:탑승|boarding	BAN	7159567
+k:탑승객|passenger	BAN	11231700
+k:태우다|burn, ignite	BAN	12130587
+k:터뜨리다|burst, pop	BAN	10610313
+k:털다|shake off	BAN	10945910
+k:토끼|rabbit	BAN	9483520
+k:통일|unification	BAN	6794875
+k:통하다|flow, pass	BAN	10564317
+k:통행|passing, passage	BAN	12723660
+k:틈|gap, crack	BAN	10319748
+k:파괴|destruction, devastation	BAN	5313550
+k:파도|wave	BAN	11073054
+k:파마|permanent, permed hair	DROP
+k:판단|judgment, decision	BAN	2744897
+k:판사|judge	BAN	13208453
+k:팔월|August	BAN	12515013
+k:팬티|panties, briefs	DROP
+k:펴다|open, spread out	BAN	631033
+k:펼쳐지다|be opened, be spread out	BAN	857884
+k:펼치다|open, spread out	BAN	8272379
+k:평화|peace	BAN	591762
+k:포장|wrapping, gift-wrapping	BAN	11555224
+k:포함|inclusion, coverage	BAN	10096881
+k:폭넓다|wide, broad	BAN	13010256
+k:폭력|violence	DROP
+k:표준어|official language	BAN	7851253
+k:표지|cover	BAN	8003713
+k:표지판|sign, notice	BAN	321149
+k:푸다|draw from, scoop up	BAN	13649023
+k:풀|starch, adhesive	BAN	3654152
+k:품다|embrace, brood	BAN	10456947
+k:품질|quality	BAN	10803258
+k:풍기다|smell, give off	BAN	10457333
+k:풍부하다|rich, abundant	BAN	256971
+k:풍선|balloon	BAN	10861910
+k:풍속|custom	BAN	2641045
+k:프로그램|program, list of shows	BAN	6330599
+k:피|blood	BAN	5288203
+k:피부|skin	BAN	8593645
+k:피우다|smoke	BAN	253452
+k:피해자|victim, sufferer	BAN	10461591
+k:필기|writing, writing down	BAN	755264
+k:필수적|essential	BAN	890467
+k:핑계|excuse	BAN	39993
+k:하나하나|each, one by one	BAN	13622542
+k:하늘색|sky blue	BAN	2595655
+k:하다|do, perform	DROP
+k:하숙집|boarding house	BAN	3631024
+k:하차|getting off, alighting	BAN	13891106
+k:학과|major, department	BAN	7111473
+k:한가하다|leisurely, unhurried	BAN	10699849
+k:한계|limit, boundary	BAN	6002347
+k:한국적|Korean, Korean style	BAN	13192529
+k:한순간|instant, moment	BAN	453910
+k:한턱|treat	BAN	1125967
+k:할인점|discount store, outlet	BAN	11162618
+k:함께|together, along with	BAN	9085751
+k:합격|pass, success	BAN	9229950
+k:항상|always, all the time	BAN	289109
+k:해결책|solution, answer	BAN	55198
+k:해방|liberation, setting free	BAN	11272396
+k:해소|resolution, relief	BAN	6088749
+k:해치다|damage, ruin	BAN	5820774
+k:핵심|key, core	BAN	2266940
+k:햇볕|sunshine, sunlight	BAN	9086850
+k:행복|blessing, luck	DROP
+k:행사|exercise, use	DROP
+k:행위|act, action	BAN	293595
+k:행정|administration	BAN	4529512
+k:행하다|do, conduct	BAN	13044456
+k:향하다|face, turn	BAN	11588067
+k:허벅지|thigh	BAN	12079291
+k:헌|old, wornout	BAN	1887240
+k:험하다|rough, rugged	BAN	5316809
+k:헤아리다|count	BAN	3911379
+k:헤어지다|part, bid farewell	BAN	33451
+k:혀|tongue	BAN	5879648
+k:현대적|modern, modernistic	BAN	9086620
+k:현장|field, spot	BAN	282671
+k:협조|cooperation, help	BAN	1333574
+k:형식|form, formality	BAN	6590307
+k:형태|form, shape	BAN	2253177
+k:호박|pumpkin	BAN	1199575
+k:홀수|odd number	BAN	12490139
+k:홍보|promotion, publicity	BAN	268130
+k:홍수|flood	BAN	2761628
+k:화면|picture, image	BAN	2645535
+k:화장|make-up	BAN	278294
+k:화재|fire	BAN	8966098
+k:화해|reconciliation	BAN	9777626
+k:확대|expansion, enlargement	BAN	2106831
+k:환상적|illusionary, dreamy	BAN	12713137
+k:환전|foreign exchange	BAN	1671776
+k:활용|use, utilization	BAN	13911022
+k:회담|talk, meeting	BAN	7806269
+k:회복|recovery, revitalization	BAN	294650
+k:회장|president	BAN	11863352
+k:회화|talk, dialogue	BAN	5937933
+k:횟수|number of times, frequency	BAN	10912789
+k:횡단보도|crosswalk, crossing	BAN	260126
+k:효과|effect, efficacy	BAN	4083292
+k:후배|junior	BAN	7516693
+k:휴가|leave, break	BAN	8424641
+k:휴양지|resort, getaway	BAN	10183338
+k:흐르다|flow, run	BAN	5729658
+k:흐름|flow, stream	BAN	10237476
+k:흘러가다|flow, run	BAN	11042149
+k:흘러나오다|come out, ooze	BAN	3731513
+k:흥미|interest, curiosity	BAN	12761234
+k:희망|hope	BAN	8159835
+k:힘없이|weakly, feebly	BAN	300925
+# 2차 검토 (바뀐 예문만 다시 봄, 안 맞으면 뺌)
+b:hotel	DROP
+b:ear	DROP
+b:below	DROP
+b:pretty, clean	DROP
+b:light (weight)	DROP
+k:가꾸다|cultivate, grow	DROP
+k:가난|poverty	DROP
+k:가라앉다|sink, settle	DROP
+k:가로막다|block, be in the way	DROP
+k:가르다|cut, divide	DROP
+k:가리키다|point, gesture	DROP
+k:가슴|chest	DROP
+k:가정|home, family	DROP
+k:가져오다|bring	DROP
+k:각각|each, every single	DROP
+k:각각|each, every	DROP
+k:각자|each, individual	DROP
+k:간|liver	DROP
+k:간단히|briefly	DROP
+k:간판|sign, signboard	DROP
+k:간편하다|simple, convenient	DROP
+k:갈다|change, replace	DROP
+k:갈비|galbi, ribs	DROP
+k:갈아타다|transfer, transship	DROP
+k:감다|wind, coil	DROP
+k:감동적|moving, touching	DROP
+k:감싸다|cover, wrap	DROP
+k:거스름돈|change	DROP
+k:거품|bubble, foam	DROP
+k:건너다|cross, go across	DROP
+k:건네다|pass over, hand over	DROP
+k:건네주다|pass over, hand over	DROP
+k:건드리다|touch	DROP
+k:걸리다|hang	DROP
+k:걸치다|hang	DROP
+k:검토|examination, investigation	DROP
+k:겉|outside, surface	DROP
+k:게시|posting	DROP
+k:견디다|bear, stand	DROP
+k:결국|conclusion, end	DROP
+k:결혼|marriage, wedding	DROP
+k:경비|expense, expenditure	DROP
+k:경쟁력|competitiveness	DROP
+k:경제|economy	DROP
+k:경제력|economic power	DROP
+k:경제적|economic	DROP
+k:곁|side, nearby	DROP
+k:계층|class	DROP
+k:고개|head	DROP
+k:고급|high class, high grade	DROP
+k:고등어|mackerel	DROP
+k:고무|rubber	DROP
+k:고생|trouble, hardship	DROP
+k:고요|silence, quiet	DROP
+k:고정|fixing, fixed	DROP
+k:곡식|grain, crop	DROP
+k:곧장|straight, directly	DROP
+k:골|goal	DROP
+k:곰|bear	DROP
+k:곱하다|multiply	DROP
+k:공격|attack, raid	DROP
+k:공연|performance, show	DROP
+k:공지|notice	DROP
+k:공포|fear	DROP
+k:과|department, section	DROP
+k:괴로움|suffering	DROP
+k:교류|exchange	DROP
+k:교외|suburb, outskirts	DROP
+k:구경거리|attraction	DROP
+k:구르다|roll	DROP
+k:구부리다|bend, curve	DROP
+k:구속|restriction, restraint	DROP
+k:구체적|concrete, specific	DROP
+k:국가|state, nation	DROP
+k:국내|domestic	DROP
+k:국립|national	DROP
+k:국민|people, national	DROP
+k:국어|official language	DROP
+k:굽히다|bend	DROP
+k:권리|right, authority	DROP
+k:귀국|homecoming	DROP
+k:귀여워하다|love, make a pet of	DROP
+k:그네|swing	DROP
+k:그대로|as it is, as it stands	DROP
+k:그러니까|so, that's why	DROP
+k:그런|like that	DROP
+k:그리움|yearning, attachment	DROP
+k:그쪽|there	DROP
+k:그치다|stop	DROP
+k:근교|suburb, outskirts	DROP
+k:근본|essence, base	DROP
+k:글자|letter, character	DROP
+k:금지|ban	DROP
+k:급격히|rapidly	DROP
+k:급속히|rapidly	DROP
+k:긋다|draw (a line)	DROP
+k:기념|commemoration, memory	DROP
+k:기르다|breed, grow	DROP
+k:기적|miracle, wonder	DROP
+k:기초|base, foundation	DROP
+k:기획|planning	DROP
+k:김|steam	DROP
+k:까다|peel, hull	DROP
+k:깎다|peel	DROP
+k:깔끔하다|clean, neat	DROP
+k:깨끗이|clean	DROP
+k:깨다|break, smash	DROP
+k:깨뜨리다|break, smash	DROP
+k:꺼지다|go out, be extinguished	DROP
+k:꺾다|break, snap	DROP
+k:꾸리다|pack	DROP
+k:꿇다|kneel	DROP
+k:꿈꾸다|dream	DROP
+k:끊어지다|be cut off, snap	DROP
+k:끌다|pull	DROP
+k:끌어당기다|pull, draw	DROP
+k:끝내|in the end, finally	DROP
+k:끼치다|cause (trouble)	DROP
+k:나다|come out, occur	DROP
+k:나뭇잎|leaf	DROP
+k:나서다|come out, come forward	DROP
+k:날개|wing	DROP
+k:남기다|leave	DROP
+k:낯설다|unknown, unfamiliar	DROP
+k:내놓다|take out	DROP
+k:내려놓다|take down, put down	DROP
+k:내려다보다|look down, glance down	DROP
+k:내려앉다|sit down on	DROP
+k:내리다|fall, descend	DROP
+k:내버리다|dump, throw away	DROP
+k:내용|content, substance	DROP
+k:내쫓다|force out, drive out	DROP
+k:냉동|freezing	DROP
+k:냉정하다|cold, callous	DROP
+k:너머|beyond, over	DROP
+k:널다|hang out	DROP
+k:넘기다|pass, miss	DROP
+k:넘어가다|go over, cross	DROP
+k:넘어뜨리다|bring down, trip	DROP
+k:노동|labor, work	DROP
+k:노려보다|glare, look sharply	DROP
+k:농산물|produce	DROP
+k:높이|high, aloft	DROP
+k:놓아두다|put	DROP
+k:놔두다|put	DROP
+k:눈동자|pupil	DROP
+k:눈물|tear	DROP
+k:눈치|tact, sense	DROP
+k:눕히다|lay	DROP
+k:느낌|feeling, sense	DROP
+k:늘어놓다|arrange, display	DROP
+k:늙다|become old, age	DROP
+k:다|all, everything	DROP
+k:다가서다|approach, become close	DROP
+k:다가오다|approach, come near	DROP
+k:다녀가다|come by, drop by	DROP
+k:다리다|iron, press	DROP
+k:다리미|iron, flatiron	DROP
+k:다물다|shut (mouth)	DROP
+k:다지다|mince, chop	DROP
+k:단|just, merely	DROP
+k:단골|regular (shop)	DROP
+k:단단하다|hard	DROP
+k:닫히다|be shut, shut	DROP
+k:달래다|calm, pacify	DROP
+k:달하다|reach	DROP
+k:담그다|soak	DROP
+k:담백하다|light, plain	DROP
+k:당시|then, at that time	DROP
+k:대략|roughly, about	DROP
+k:대변|feces, excrements	DROP
+k:대사|line	DROP
+k:대상|target, subject	DROP
+k:대응|response	DROP
+k:대접|reception, treatment	DROP
+k:대처|management, dealing with	DROP
+k:대통령|president	DROP
+k:대표|representative	DROP
+k:대표적|representative	DROP
+k:대하다|face, confront	DROP
+k:대회|meeting, convention	DROP
+k:더욱이|besides	DROP
+k:덩어리|lump, mass	DROP
+k:덮다|cover	DROP
+k:도장|seal, stamp	DROP
+k:독|poison	DROP
+k:독립|independence	DROP
+k:돌려받다|regain, recover	DROP
+k:돌려보내다|return	DROP
+k:돌려주다|give back, return	DROP
+k:돌아서다|turn	DROP
+k:동그랗다|circular, ball-shaped	DROP
+k:동양인|Asian	DROP
+k:돼지|pig	DROP
+k:되찾다|return, recover	DROP
+k:두뇌|brain	DROP
+k:두드러지다|stick out, protrude	DROP
+k:두드리다|knock, tap	DROP
+k:두려워하다|fear, dread	DROP
+k:둥글다|round	DROP
+k:뒤지다|go through, search through	DROP
+k:뒤쪽|back	DROP
+k:드라이브|drive	DROP
+k:들다|hold, take	DROP
+k:들어서다|step in	DROP
+k:들어주다|receive, accept	DROP
+k:등|back	DROP
+k:따다|pick	DROP
+k:따라서|therefore, so	DROP
+k:딱딱하다|hard	DROP
+k:땅속|underground	DROP
+k:때로|sometimes	DROP
+k:때리다|hit, beat	DROP
+k:떨다|shake, tremble	DROP
+k:떨어뜨리다|drop	DROP
+k:떨어지다|fall, drop	DROP
+k:똑같이|equally, evenly	DROP
+k:똥|feces, excrement	DROP
+k:뛰어나오다|run out	DROP
+k:뛰어내리다|jump down, leap down	DROP
+k:뜯다|tear off, rip	DROP
+k:띠다|take on, bear	DROP
+k:량|amount	DROP
+k:마디|joint, knot	DROP
+k:마땅히|naturally	DROP
+k:마무리|end, finish	DROP
+k:마음속|innermost thoughts, mind	DROP
+k:마음씨|nature, disposition	DROP
+k:마중|pick up	DROP
+k:마찬가지|the same	DROP
+k:막|violently, wildly	DROP
+k:막다|block, close	DROP
+k:만약|supposing, in case	DROP
+k:만일|supposing	DROP
+k:만지다|touch	DROP
+k:많아지다|increase, grow	DROP
+k:말다|roll, roll up	DROP
+k:맑다|clean, clear	DROP
+k:맘|mind, nature	DROP
+k:맞다|be beaten, be hit	DROP
+k:맞서다|face, confront	DROP
+k:맞히다|guess right, hit	DROP
+k:매|whip, rod	DROP
+k:매다|tie, bind	DROP
+k:매달다|hang, dangle	DROP
+k:매달리다|hang on, cling	DROP
+k:매체|medium	DROP
+k:맺다|form, bear (fruit)	DROP
+k:먹이|feed	DROP
+k:멀쩡하다|intact, unharmed	DROP
+k:메우다|fill, fill up	DROP
+k:명령|order, command	DROP
+k:모습|appearance, figure	DROP
+k:모양|shape	DROP
+k:목|neck	DROP
+k:목사|minister, priest	DROP
+k:목적|purpose	DROP
+k:몫|share, portion	DROP
+k:몰려오다|crowd, throng	DROP
+k:몹시|much, extremely	DROP
+k:몽땅|all, entirely	DROP
+k:무기|weapon, arms	DROP
+k:무덤|grave	DROP
+k:무용|dance	DROP
+k:묶다|tie, bind	DROP
+k:문자|letter	DROP
+k:물감|paint, dye	DROP
+k:물건|article, thing	DROP
+k:물결|wave	DROP
+k:물다|bite	DROP
+k:물질적|material	DROP
+k:미끄러지다|slip, skid	DROP
+k:미움|hate, hatred	DROP
+k:미치다|reach	DROP
+k:민족|people, ethnic group	DROP
+k:민주주의|democracy	DROP
+k:밉다|hateful	DROP
+k:바라보다|look, stare	DROP
+k:바르다|apply, spread	DROP
+k:바르다|straight, upright	DROP
+k:바위|rock, boulder	DROP
+k:바지|pants	DROP
+k:박다|hammer, ram	DROP
+k:반납|return	DROP
+k:반영|reflection	DROP
+k:반장|head, chief	DROP
+k:반죽|dough	DROP
+k:반품|return	DROP
+k:발걸음|step, pace	DROP
+k:발급|issue	DROP
+k:발꿈치|heel	DROP
+k:발바닥|sole	DROP
+k:밝다|light, brilliant	DROP
+k:방울|drop	DROP
+k:배부르다|full	DROP
+k:뱃속|mind, stomach	DROP
+k:뱉다|spit	DROP
+k:번화하다|bustling, busy	DROP
+k:벌금|fine, penalty	DROP
+k:벌리다|spread	DROP
+k:벨|bell	DROP
+k:병실|ward, hospital room	DROP
+k:보고서|report	DROP
+k:보관|safekeeping, custody	DROP
+k:보급|diffusion, distribution	DROP
+k:보라색|violet, purple	DROP
+k:보수|pay, reward	DROP
+k:보조|help, subsidy	DROP
+k:보행자|pedestrian, walker	DROP
+k:복수|revenge	DROP
+k:복습|review	DROP
+k:복용|taking, dosing oneself	DROP
+k:볶다|stir-fry	DROP
+k:본래|origin	DROP
+k:본질|essence, nature	DROP
+k:볼거리|attraction, sight	DROP
+k:봉사|service, serving	DROP
+k:봉지|bag, pouch	DROP
+k:부딪치다|hit, bump	DROP
+k:부러지다|break, be broken	DROP
+k:부르다|call for, call out for	DROP
+k:부르다|full (stomach)	DROP
+k:부수다|break, smash	DROP
+k:부위|region	DROP
+k:부츠|boot	DROP
+k:부치다|fry, griddle	DROP
+k:부품|part, component	DROP
+k:분단|partition, division	DROP
+k:분명하다|distinct	DROP
+k:분포|distribution	DROP
+k:불가능|impossibility	DROP
+k:불꽃|flame	DROP
+k:불다|blow	DROP
+k:불러일으키다|arouse, bring about	DROP
+k:불리다|soak, sodden	DROP
+k:불평등|inequality, disparity	DROP
+k:붙들다|hold, grasp	DROP
+k:붙이다|stick, paste	DROP
+k:비결|secret, know-how	DROP
+k:비기다|tie	DROP
+k:비롯하다|start, begin	DROP
+k:비명|scream, shriek	DROP
+k:비우다|empty	DROP
+k:비중|weight, importance	DROP
+k:비추다|shine, illuminate	DROP
+k:비치다|shine	DROP
+k:비판적|critical	DROP
+k:빗|comb, hairbrush	DROP
+k:빗방울|raindrop, rain	DROP
+k:빚다|make, mould	DROP
+k:빛|light	DROP
+k:빛나다|shine	DROP
+k:빠뜨리다|drop, let fall into	DROP
+k:빠짐없이|without exception	DROP
+k:빨다|suck, puff on	DROP
+k:빨다|wash, clean	DROP
+k:빼다|take out, draw	DROP
+k:뺨|cheek	DROP
+k:뿌리치다|shake off	DROP
+k:사나이|man	DROP
+k:사들이다|buy up, lay in	DROP
+k:사립|private	DROP
+k:사망|death, passing away	DROP
+k:사상|thought, ideology	DROP
+k:사용자|user, consumer	DROP
+k:사월|April	DROP
+k:사이|space, distance	DROP
+k:사이좋다|close, friendly	DROP
+k:사장|president, chief executive	DROP
+k:사회자|host, master of ceremonies	DROP
+k:살아나다|revive, return to life	DROP
+k:살펴보다|examine, check	DROP
+k:살피다|examine, check	DROP
+k:삶다|boil	DROP
+k:삼키다|swallow	DROP
+k:상대적|relative	DROP
+k:상승|rise, increase	DROP
+k:새다|leak, escape	DROP
+k:새다|dawn	DROP
+k:생각|thought	DROP
+k:생기|life, liveliness	DROP
+k:생존|survival	DROP
+k:서|west	DROP
+k:서늘하다|cool, chilly	DROP
+k:서쪽|west	DROP
+k:선거|election	DROP
+k:선선하다|cool, refreshing	DROP
+k:선진|advanced	DROP
+k:설립|establishment, foundation	DROP
+k:설마|surely not	DROP
+k:설정|set-up	DROP
+k:성장|growth	DROP
+k:성적|record, results	DROP
+k:세계|world, universe	DROP
+k:세계화|globalization	DROP
+k:세다|count	DROP
+k:세력|power, authority	DROP
+k:세련되다|polished, refined	DROP
+k:세로|height, length	DROP
+k:세상|world	DROP
+k:세우다|pick up, raise up	DROP
+k:세월|time	DROP
+k:세탁|washing, laundry	DROP
+k:세트|set	DROP
+k:소나기|shower	DROP
+k:소매|sleeve	DROP
+k:소비자|consumer	DROP
+k:소원|wish, hope	DROP
+k:손길|hand	DROP
+k:손바닥|palm	DROP
+k:손잡이|handle, grip	DROP
+k:손질|care, upkeep	DROP
+k:송이|bunch, cluster	DROP
+k:쇠|iron	DROP
+k:쇼|show	DROP
+k:수고|trouble, effort	DROP
+k:수단|means, method	DROP
+k:수동적|passive	DROP
+k:수수료|commission, fee	DROP
+k:수요|demand	DROP
+k:수정|modification, amendment	DROP
+k:수표|check	DROP
+k:순서|order, sequence	DROP
+k:순진|innocence	DROP
+k:스위치|switch	DROP
+k:스튜디오|studio	DROP
+k:승무원|crew member	DROP
+k:시간표|schedule	DROP
+k:시대|period	DROP
+k:시선|eyes, gaze	DROP
+k:시원하다|cool	DROP
+k:시중|market	DROP
+k:시키다|order	DROP
+k:식다|cool, cool down	DROP
+k:식탁|dining table	DROP
+k:식후|after a meal	DROP
+k:신경|nerve	DROP
+k:신다|put on, wear	DROP
+k:신부|Father, Catholic priest	DROP
+k:신앙|faith, religious belief	DROP
+k:신체|body	DROP
+k:신체적|physical	DROP
+k:싣다|load, lade	DROP
+k:실제|truth, actual state	DROP
+k:실천|practice, action	DROP
+k:실현|realization	DROP
+k:심장|heart	DROP
+k:심정|feeling, thought	DROP
+k:싱겁다|not salty, flat	DROP
+k:쌓다|pile, heap	DROP
+k:썩다|decay, rot	DROP
+k:썰다|slice, cut	DROP
+k:쏘다|shoot	DROP
+k:쓸데없다|needless, useless	DROP
+k:씌우다|put something on, cover	DROP
+k:씨앗|seed	DROP
+k:아냐|no, nope	DROP
+k:아래쪽|lower part, downward	DROP
+k:악화|aggravation, worsening	DROP
+k:안내문|letter of notice, notice	DROP
+k:안다|embrace, hug	DROP
+k:안되다|pitiful, poor	DROP
+k:앉히다|seat	DROP
+k:암|cancer, tumor	DROP
+k:앞뒤|front and back	DROP
+k:애정|love, affection	DROP
+k:액수|sum, amount	DROP
+k:약혼녀|fiancee, bride-to-be	DROP
+k:어기다|break, infringe	DROP
+k:어르신|elder, senior	DROP
+k:어머|oh my	DROP
+k:억울하다|unfair, wronged	DROP
+k:언론|press, media	DROP
+k:얹다|place, lay	DROP
+k:얼리다|freeze	DROP
+k:업체|company, business entity	DROP
+k:엉덩이|butt, buttocks	DROP
+k:엊그제|some time ago	DROP
+k:여보|honey, dear	DROP
+k:역사상|in history	DROP
+k:엮다|weave, braid	DROP
+k:연구원|researcher	DROP
+k:연극|play, drama	DROP
+k:연기|delay, postponement	DROP
+k:연기|acting, performance	DROP
+k:연도|year	DROP
+k:연출|production, direction	DROP
+k:연하다|soft, tender	DROP
+k:열중|absorption, immersion	DROP
+k:엿보다|peep, look furtively	DROP
+k:예상|forecast, expectation	DROP
+k:옛|old, ancient	DROP
+k:오늘날|today, these days	DROP
+k:오른편|right	DROP
+k:오월|May	DROP
+k:올|this year	DROP
+k:올라타다|get on	DROP
+k:올려다보다|look up	DROP
+k:외모|appearance, looks	DROP
+k:외아들|only son	DROP
+k:요소|element, component	DROP
+k:용도|use, purpose	DROP
+k:우물|well	DROP
+k:우울|depression, melancholy	DROP
+k:우측|right, right side	DROP
+k:운영|operation, management	DROP
+k:운행|running, operation	DROP
+k:울리다|ring, sound	DROP
+k:움직임|movement, motion	DROP
+k:웃음|smile, laughter	DROP
+k:원래|origin	DROP
+k:원룸|studio	DROP
+k:원만하다|mild, good-tempered	DROP
+k:원서|application	DROP
+k:원칙|rule, principle	DROP
+k:웬만하다|tolerable, passable	DROP
+k:위기|crisis, emergency	DROP
+k:유물|relic, remains	DROP
+k:유월|June	DROP
+k:유일|sole	DROP
+k:유적|remains, ruins	DROP
+k:유지|keeping, maintaining	DROP
+k:유치하다|attract, invite	DROP
+k:유혹|enticement, lure	DROP
+k:육교|overpass	DROP
+k:육체|body	DROP
+k:육체적|physical	DROP
+k:은혜|favor, kindness	DROP
+k:음료수|beverage, drink	DROP
+k:음반|record, disk	DROP
+k:응급실|ER, emergency room	DROP
+k:의류|clothes, clothing	DROP
+k:의무적|mandatory, obligatory	DROP
+k:의문|doubt, question	DROP
+k:의복|clothes, garment	DROP
+k:의사|mind, intention	DROP
+k:의욕|volition, zeal	DROP
+k:의지|will, volition	DROP
+k:이|two	DROP
+k:이내|soon, promptly	DROP
+k:이대로|as it is	DROP
+k:이동|movement, migration	DROP
+k:이루다|form, make	DROP
+k:이른바|as they say, so-called	DROP
+k:이민|emigration	DROP
+k:이사|house-moving, removal	DROP
+k:이왕|already, now that	DROP
+k:이윽고|soon afterward, in a while	DROP
+k:이자|interest	DROP
+k:이하|and below, and less	DROP
+k:이해|understanding	DROP
+k:이해관계|interests	DROP
+k:이혼|divorce	DROP
+k:인간적|human	DROP
+k:인상|raise, increase	DROP
+k:인쇄|printing	DROP
+k:인연|fate, connection	DROP
+k:일단|first, in the first place	DROP
+k:일등|first, first class	DROP
+k:일반적|general	DROP
+k:일으키다|raise someone up, pick up	DROP
+k:일정|fixed, constant	DROP
+k:일정|program, schedule	DROP
+k:일치|accord, agreement	DROP
+k:일행|party, company	DROP
+k:일회용|disposable, throwaway	DROP
+k:일회용품|disposable, throwaway	DROP
+k:읽히다|be read	DROP
+k:입히다|dress, clothe	DROP
+k:잎|leaf	DROP
+k:자|letter, character	DROP
+k:자극|stimulus, stimulation	DROP
+k:자본|capital, fund	DROP
+k:자세하다|detailed, minute	DROP
+k:자신감|self-assurance, confidence	DROP
+k:자연적|natural	DROP
+k:자원|resource, material	DROP
+k:작동|operation	DROP
+k:작용|working, function	DROP
+k:작은어머니|aunt	DROP
+k:잘되다|go well	DROP
+k:잘리다|be cut, be severed	DROP
+k:잡다|hold, grab	DROP
+k:잡아당기다|pull	DROP
+k:잡히다|be arrested, be held	DROP
+k:장관|minister	DROP
+k:장례식|funeral	DROP
+k:장사|business	DROP
+k:장소|place, venue	DROP
+k:장점|strength	DROP
+k:재다|measure	DROP
+k:재판|trial	DROP
+k:잼|jam	DROP
+k:저거|that	DROP
+k:저것|that	DROP
+k:저런|that, that kind of	DROP
+k:저렇다|that, like that	DROP
+k:저마다|each	DROP
+k:저분|that person (polite)	DROP
+k:저울|scale	DROP
+k:저지르다|commit, make	DROP
+k:저쪽|that side, that way	DROP
+k:저축|saving	DROP
+k:적어지다|drop, fall	DROP
+k:적절하다|right, appropriate	DROP
+k:전국적|nationwide	DROP
+k:전국적|national, nationwide	DROP
+k:전달|delivery, transmission	DROP
+k:전망|view	DROP
+k:전원|power, socket	DROP
+k:전쟁|war	DROP
+k:절대적|absolute	DROP
+k:점|point, dot	DROP
+k:접속|connection	DROP
+k:접수|reception, registration	DROP
+k:젓다|stir	DROP
+k:정기|periodic	DROP
+k:정기적|periodic	DROP
+k:정도|degree	DROP
+k:정류장|stop	DROP
+k:정면|front	DROP
+k:정부|government	DROP
+k:정원|capacity	DROP
+k:정착|settlement	DROP
+k:정치인|politician	DROP
+k:정치적|political	DROP
+k:제도|institution, system	DROP
+k:제일|first	DROP
+k:제자|disciple, pupil	DROP
+k:제출|submission	DROP
+k:조끼|vest	DROP
+k:조상|ancestor	DROP
+k:조심|caution, carefulness	DROP
+k:조작|operation, manipulation	DROP
+k:졸업생|graduate	DROP
+k:종아리|calf	DROP
+k:종이|paper	DROP
+k:좌측|left, left side	DROP
+k:주먹|fist	DROP
+k:주식|share, stock	DROP
+k:주의|caution	DROP
+k:주전자|kettle	DROP
+k:주차장|parking lot	DROP
+k:죽다|die	DROP
+k:죽음|death	DROP
+k:준비|preparation	DROP
+k:줄기|trunk, stem	DROP
+k:줄어들다|diminish	DROP
+k:줄이다|turn down, reduce	DROP
+k:중단|suspension	DROP
+k:중독|addiction, poisoning	DROP
+k:중부|central	DROP
+k:즉|that is	DROP
+k:증가|growth, rise	DROP
+k:증명서|certificate	DROP
+k:지나가다|pass, go by	DROP
+k:지나다|pass, elapse	DROP
+k:지니다|keep	DROP
+k:지다|set	DROP
+k:지위|status, rank	DROP
+k:지출|expense, expenditure	DROP
+k:지폐|bill	DROP
+k:진로|course	DROP
+k:진출|expansion	DROP
+k:진행자|host, emcee	DROP
+k:질서|order	DROP
+k:집다|pick up	DROP
+k:짓|act	DROP
+k:쫓아가다|chase after	DROP
+k:쫓아내다|throw out, kick out	DROP
+k:쫓아오다|come after	DROP
+k:찌르다|pierce, poke	DROP
+k:찍다|take (a photo)	DROP
+k:찍다|stamp	DROP
+k:찢다|tear, rip	DROP
+k:착하다|kind, generous	DROP
+k:찾아보다|look up, search	DROP
+k:채우다|fill	DROP
+k:채택|selection, choice	DROP
+k:챙기다|pack, take care of	DROP
+k:천국|heaven	DROP
+k:철도|rail, railroad	DROP
+k:첫째|first	DROP
+k:체계|system	DROP
+k:체면|face, honor	DROP
+k:초청|invitation	DROP
+k:최근|recently	DROP
+k:최신|latest, newest	DROP
+k:최저|the lowest, bottom	DROP
+k:출근|going to work	DROP
+k:출연|appearing	DROP
+k:출입국|immigration	DROP
+k:충돌|collision, clash	DROP
+k:취향|taste, preference	DROP
+k:칠십|seventy	DROP
+k:침|saliva	DROP
+k:켜다|light, ignite	DROP
+k:코스|course	DROP
+k:코트|court	DROP
+k:콘서트|music concert	DROP
+k:타다|burn	DROP
+k:타다|mix, add	DROP
+k:타다|receive	DROP
+k:탑승|boarding	DROP
+k:태우다|burn, ignite	DROP
+k:터뜨리다|burst, pop	DROP
+k:튀기다|fry	DROP
+k:특히|specially, particularly	DROP
+k:파괴|destruction, devastation	DROP
+k:파다|dig	DROP
+k:파도|wave	DROP
+k:판사|judge	DROP
+k:표준어|official language	DROP
+k:표지|cover	DROP
+k:표지판|sign, notice	DROP
+k:푸다|draw from, scoop up	DROP
+k:풀|starch, adhesive	DROP
+k:풍선|balloon	DROP
+k:피|blood	DROP
+k:피부|skin	DROP
+k:피우다|smoke	DROP
+k:피해자|victim, sufferer	DROP
+k:필기|writing, writing down	DROP
+k:핑계|excuse	DROP
+k:하나하나|each, one by one	DROP
+k:하늘색|sky blue	DROP
+k:하도|too, excessively	DROP
+k:학과|major, department	DROP
+k:한턱|treat	DROP
+k:할인점|discount store, outlet	DROP
+k:합격|pass, success	DROP
+k:합계|total, sum total	DROP
+k:해방|liberation, setting free	DROP
+k:핵심|key, core	DROP
+k:행정|administration	DROP
+k:행하다|do, conduct	DROP
+k:향하다|face, turn	DROP
+k:허벅지|thigh	DROP
+k:헌|old, wornout	DROP
+k:헤아리다|count	DROP
+k:헤어지다|part, bid farewell	DROP
+k:형성|formation, building	DROP
+k:형식|form, formality	DROP
+k:형태|form, shape	DROP
+k:홍보|promotion, publicity	DROP
+k:홍수|flood	DROP
+k:화면|picture, image	DROP
+k:화장|make-up	DROP
+k:확대|expansion, enlargement	DROP
+k:확실하다|certain, sure	DROP
+k:확장|expansion, extension	DROP
+k:환전|foreign exchange	DROP
+k:회장|president	DROP
+k:휴가|leave, break	DROP
+k:희망|hope	DROP
+k:힘없이|weakly, feebly	DROP
+k:현장|field, spot	DROP
+k:특성|characteristic, trait	DROP
+k:특별히|specially, particularly	DROP

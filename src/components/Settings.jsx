@@ -140,6 +140,9 @@ export default function Settings({ settings, mineCount, onChange, onResetStats, 
             초급·중급 단어와 영어·일본어 번역은 국립국어원 「한국어기초사전」(krdict.korean.go.kr)에서 가져왔어요(CC BY-SA 2.0 KR).
             일본어 표기는 JMdict(EDRDG, CC BY-SA 4.0)를 참고해 다듬었어요. 가공한 단어 데이터도 같은 조건(CC BY-SA)으로 공개해요.
           </p>
+          <p className="small muted">
+            빈칸 채우기 게임의 영어 예문과 한국어 번역은 Tatoeba(tatoeba.org)에서 가져왔어요(CC BY 2.0 FR). 단어 뜻에 맞는 예문만 골라 썼어요.
+          </p>
         </section>
 
         <p className="version tiny muted">버전 {__APP_VERSION__}</p>
