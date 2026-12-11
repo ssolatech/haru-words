@@ -33,7 +33,11 @@ function demoPlugin() {
     configResolved: (c) => {
       outDir = path.resolve(c.root, c.build.outDir)
     },
-    transformIndexHtml: (html) => html.replace(/\n\s*<link rel="manifest"[^>]*>/, ''),
+    // 작업물 사이트는 검색엔진에 안 올리기로 해서 체험판에도 noindex를 넣는다.
+    transformIndexHtml: (html) =>
+      html
+        .replace(/\n\s*<link rel="manifest"[^>]*>/, '')
+        .replace(/<meta charset="UTF-8" \/>/, '$&\n    <meta name="robots" content="noindex, nofollow" />'),
     closeBundle() {
       for (const f of ['sw.js', 'manifest.webmanifest']) fs.rmSync(path.join(outDir, f), { force: true })
     },
