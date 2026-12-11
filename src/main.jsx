@@ -12,7 +12,7 @@ createRoot(document.getElementById('root')).render(
 )
 
 // 배포된 앱에서만 서비스 워커를 등록한다. (개발 중에는 캐시 때문에 헷갈리지 않게)
-if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+if (import.meta.env.PROD && !import.meta.env.VITE_DEMO && 'serviceWorker' in navigator) {
   window.addEventListener('load', async () => {
     const reg = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => null)
     if (!reg) return

@@ -3,7 +3,8 @@
 import { BUILTIN } from './words.js'
 import { isKana } from './romaji.js'
 
-const KEY = 'haru-words'
+// 프로토타입(데모) 빌드는 같은 주소(ssolatech.github.io)의 실제 앱 기록과 섞이지 않게 다른 이름으로 저장한다.
+const KEY = import.meta.env.VITE_DEMO ? 'haru-words-demo' : 'haru-words'
 export const MAX_DAILY = 20
 export const LIMITS = { ko: 40, en: 60, ja: 40, kana: 40, emoji: 16 }
 const MAX_MINE = 2000
